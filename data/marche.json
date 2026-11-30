@@ -1,94 +1,102 @@
 {
- "date": "2026-11-29",
- "heure_utc": "00:47",
+ "date": "2026-11-30",
+ "heure_utc": "00:53",
  "canal": "Adzuna (API officielle, agrégateur d'offres)",
  "requete": "title_only=\"community manager\" (mots dans le titre), pays = France, tri par date, 6 pages de 50 au plus ; puis titre vérifié (« community manag… » ou « CM »)",
- "total_annonce": 1356,
- "nb_analysees": 71,
+ "total_annonce": 1295,
+ "nb_analysees": 77,
  "variantes": [
   [
-   "chargé de communication",
-   1431
+   "community manager",
+   1295
   ],
   [
-   "community manager",
-   1356
+   "chargé de communication",
+   1162
   ],
   [
    "chargé de communication digitale",
-   184
+   137
   ],
   [
    "content manager",
-   81
-  ],
-  [
-   "social media manager",
    77
   ],
   [
+   "social media manager",
+   63
+  ],
+  [
    "influence manager",
-   24
+   27
   ],
   [
    "brand content manager",
-   9
+   8
   ],
   [
    "responsable communication digitale",
-   9
+   6
   ]
  ],
  "regions": [
   [
    "Ile-de-France",
-   30
+   28
+  ],
+  [
+   "DOM-TOM",
+   9
+  ],
+  [
+   "Non précisé",
+   8
   ],
   [
    "Auvergne-Rhône-Alpes",
    8
   ],
   [
-   "Non précisé",
-   7
-  ],
-  [
-   "Occitanie",
-   6
-  ],
-  [
    "Provence-Alpes-Côte d'Azur",
    5
   ],
   [
-   "Hauts-De-France",
-   3
-  ],
-  [
-   "Pays de la Loire",
-   3
-  ],
-  [
-   "DOM-TOM",
-   3
-  ],
-  [
-   "Normandie",
-   2
+   "Occitanie",
+   5
   ],
   [
    "Nouvelle-Aquitaine",
+   4
+  ],
+  [
+   "Pays de la Loire",
+   4
+  ],
+  [
+   "Hauts-De-France",
    2
   ],
   [
    "Bretagne",
    2
+  ],
+  [
+   "Centre",
+   1
+  ],
+  [
+   "Normandie",
+   1
   ]
  ],
  "departements": [
   [
    "Paris",
-   11
+   9
+  ],
+  [
+   "La Réunion",
+   7
   ],
   [
    "Rhône",
@@ -96,14 +104,22 @@
   ],
   [
    "Yvelines",
-   5
-  ],
-  [
-   "Hauts-de-Seine",
-   5
+   4
   ],
   [
    "Alpes-Maritimes",
+   4
+  ],
+  [
+   "Hauts-de-Seine",
+   4
+  ],
+  [
+   "Val-d'Oise",
+   4
+  ],
+  [
+   "Seine-Saint-Denis",
    3
   ],
   [
@@ -111,19 +127,7 @@
    3
   ],
   [
-   "Loire-Atlantique",
-   3
-  ],
-  [
    "Haute-Garonne",
-   3
-  ],
-  [
-   "Val-d'Oise",
-   3
-  ],
-  [
-   "La Réunion",
    3
   ]
  ],
@@ -132,16 +136,16 @@
  "teletravail": 1,
  "contrats": [
   [
+   "Non précisé",
+   25
+  ],
+  [
    "Alternance",
-   33
+   24
   ],
   [
    "Stage",
-   13
-  ],
-  [
-   "Non précisé",
-   10
+   15
   ],
   [
    "CDD / mission",
@@ -149,7 +153,7 @@
   ],
   [
    "CDI",
-   6
+   4
   ],
   [
    "Freelance",
@@ -157,17 +161,11 @@
   ]
  ],
  "salaires": {
-  "Alternance": {
-   "nb": 9,
-   "min": 14226,
-   "mediane": 22404,
-   "max": 22800
-  },
-  "CDD / mission": {
-   "nb": 2,
-   "min": 19284,
-   "mediane": 31500,
-   "max": 31500
+  "Non précisé": {
+   "nb": 18,
+   "min": 13890,
+   "mediane": 13890,
+   "max": 44080
   },
   "CDI": {
    "nb": 1,
@@ -175,14 +173,20 @@
    "mediane": 37500,
    "max": 37500
   },
-  "Non précisé": {
-   "nb": 3,
-   "min": 27000,
+  "Alternance": {
+   "nb": 1,
+   "min": 24000,
+   "mediane": 24000,
+   "max": 24000
+  },
+  "CDD / mission": {
+   "nb": 2,
+   "min": 19284,
    "mediane": 31500,
    "max": 31500
   }
  },
- "nb_salaires_affiches": 15,
+ "nb_salaires_affiches": 22,
  "competences": {
   "Réseaux": [
    [
@@ -191,82 +195,70 @@
    ],
    [
     "TikTok",
-    9
+    8
    ],
    [
     "Facebook",
-    6
+    7
    ],
    [
     "LinkedIn",
-    3
-   ],
-   [
-    "X / Twitter",
-    1
+    5
    ],
    [
     "Pinterest",
-    1
-   ],
-   [
-    "Snapchat",
     1
    ]
   ],
   "Outils": [
    [
-    "ChatGPT / IA générative",
-    3
-   ],
-   [
-    "Meta Business Suite",
-    1
-   ],
-   [
     "Excel",
+    2
+   ],
+   [
+    "ChatGPT / IA générative",
     1
    ]
   ],
   "Compétences": [
    [
     "Création de contenu",
-    19
-   ],
-   [
-    "Vidéo / Reels",
-    14
+    22
    ],
    [
     "Modération / animation",
-    13
+    22
    ],
    [
-    "Stratégie social media",
-    10
+    "Vidéo / Reels",
+    12
+   ],
+   [
+    "Reporting / KPI",
+    12
    ],
    [
     "SEO",
     8
    ],
    [
-    "Photo",
-    6
-   ],
-   [
     "Rédaction",
     5
    ],
    [
-    "Veille",
+    "Stratégie social media",
     5
    ],
    [
-    "Événementiel",
+    "Photo",
     4
    ],
    [
-    "Reporting / KPI",
+    "Veille",
+    3
+   ],
+   [
+    "Événementiel",
     3
    ],
    [
@@ -276,36 +268,28 @@
    [
     "Influence",
     1
+   ],
+   [
+    "Newsletter / emailing",
+    1
    ]
   ]
  },
  "entreprises": [
   [
    "ISCOD",
-   21
+   22
   ],
   [
-   "E.Leclerc",
-   3
-  ],
-  [
-   "Lin. K",
-   3
-  ],
-  [
-   "Digital School of Paris",
-   3
+   "Emploi DomTom",
+   16
   ],
   [
    "Tetranergy Business School Réunion",
    3
   ],
   [
-   "Crit",
-   2
-  ],
-  [
-   "ED'UP BUSINESS SCHOOL",
+   "E.Leclerc",
    2
   ],
   [
@@ -321,23 +305,35 @@
    2
   ],
   [
+   "Lin. K",
+   2
+  ],
+  [
    "Institut Lyfe",
    2
   ],
   [
-   "L'École Française",
-   2
-  ],
-  [
-   "Etam",
+   "Domia Group",
    1
   ],
   [
-   "Passtech Games",
+   "P&G",
    1
   ],
   [
-   "GEODIS",
+   "Procter & Gamble",
+   1
+  ],
+  [
+   "Groupement Mousquetaires",
+   1
+  ],
+  [
+   "Acadomia",
+   1
+  ],
+  [
+   "Crit",
    1
   ]
  ]
