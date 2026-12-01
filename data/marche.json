@@ -1,30 +1,30 @@
 {
- "date": "2026-11-30",
- "heure_utc": "00:53",
+ "date": "2026-12-01",
+ "heure_utc": "01:18",
  "canal": "Adzuna (API officielle, agrégateur d'offres)",
  "requete": "title_only=\"community manager\" (mots dans le titre), pays = France, tri par date, 6 pages de 50 au plus ; puis titre vérifié (« community manag… » ou « CM »)",
- "total_annonce": 1295,
- "nb_analysees": 77,
+ "total_annonce": 1458,
+ "nb_analysees": 59,
  "variantes": [
   [
    "community manager",
-   1295
+   1458
   ],
   [
    "chargé de communication",
-   1162
+   1160
   ],
   [
    "chargé de communication digitale",
-   137
+   132
   ],
   [
    "content manager",
-   77
+   78
   ],
   [
    "social media manager",
-   63
+   61
   ],
   [
    "influence manager",
@@ -42,38 +42,34 @@
  "regions": [
   [
    "Ile-de-France",
-   28
-  ],
-  [
-   "DOM-TOM",
-   9
+   20
   ],
   [
    "Non précisé",
    8
   ],
   [
-   "Auvergne-Rhône-Alpes",
-   8
-  ],
-  [
-   "Provence-Alpes-Côte d'Azur",
-   5
-  ],
-  [
-   "Occitanie",
-   5
+   "DOM-TOM",
+   6
   ],
   [
    "Nouvelle-Aquitaine",
+   5
+  ],
+  [
+   "Auvergne-Rhône-Alpes",
+   5
+  ],
+  [
+   "Provence-Alpes-Côte d'Azur",
    4
   ],
   [
-   "Pays de la Loire",
-   4
+   "Occitanie",
+   3
   ],
   [
-   "Hauts-De-France",
+   "Centre",
    2
   ],
   [
@@ -81,7 +77,11 @@
    2
   ],
   [
-   "Centre",
+   "Pays de la Loire",
+   2
+  ],
+  [
+   "Hauts-De-France",
    1
   ],
   [
@@ -92,14 +92,6 @@
  "departements": [
   [
    "Paris",
-   9
-  ],
-  [
-   "La Réunion",
-   7
-  ],
-  [
-   "Rhône",
    6
   ],
   [
@@ -111,15 +103,11 @@
    4
   ],
   [
-   "Hauts-de-Seine",
+   "La Réunion",
    4
   ],
   [
-   "Val-d'Oise",
-   4
-  ],
-  [
-   "Seine-Saint-Denis",
+   "Rhône",
    3
   ],
   [
@@ -127,33 +115,45 @@
    3
   ],
   [
-   "Haute-Garonne",
-   3
+   "Gironde",
+   2
+  ],
+  [
+   "Hauts-de-Seine",
+   2
+  ],
+  [
+   "Haute-Vienne",
+   2
+  ],
+  [
+   "Seine-Saint-Denis",
+   2
   ]
  ],
- "auvergne": 8,
+ "auvergne": 5,
  "puy_de_dome": 0,
  "teletravail": 1,
  "contrats": [
   [
    "Non précisé",
-   25
+   23
   ],
   [
    "Alternance",
-   24
+   17
   ],
   [
    "Stage",
-   15
+   11
   ],
   [
    "CDD / mission",
-   8
+   6
   ],
   [
    "CDI",
-   4
+   1
   ],
   [
    "Freelance",
@@ -162,48 +162,30 @@
  ],
  "salaires": {
   "Non précisé": {
-   "nb": 18,
+   "nb": 17,
    "min": 13890,
    "mediane": 13890,
    "max": 44080
-  },
-  "CDI": {
-   "nb": 1,
-   "min": 37500,
-   "mediane": 37500,
-   "max": 37500
-  },
-  "Alternance": {
-   "nb": 1,
-   "min": 24000,
-   "mediane": 24000,
-   "max": 24000
-  },
-  "CDD / mission": {
-   "nb": 2,
-   "min": 19284,
-   "mediane": 31500,
-   "max": 31500
   }
  },
- "nb_salaires_affiches": 22,
+ "nb_salaires_affiches": 17,
  "competences": {
   "Réseaux": [
    [
     "Instagram",
-    10
-   ],
-   [
-    "TikTok",
-    8
-   ],
-   [
-    "Facebook",
     7
    ],
    [
+    "TikTok",
+    6
+   ],
+   [
+    "Facebook",
+    6
+   ],
+   [
     "LinkedIn",
-    5
+    4
    ],
    [
     "Pinterest",
@@ -222,75 +204,67 @@
   ],
   "Compétences": [
    [
-    "Création de contenu",
-    22
-   ],
-   [
     "Modération / animation",
-    22
+    19
    ],
    [
-    "Vidéo / Reels",
-    12
+    "Création de contenu",
+    14
    ],
    [
     "Reporting / KPI",
     12
    ],
    [
+    "Vidéo / Reels",
+    6
+   ],
+   [
     "SEO",
-    8
-   ],
-   [
-    "Rédaction",
-    5
-   ],
-   [
-    "Stratégie social media",
-    5
-   ],
-   [
-    "Photo",
     4
    ],
    [
-    "Veille",
+    "Rédaction",
     3
    ],
    [
-    "Événementiel",
+    "Stratégie social media",
     3
    ],
    [
     "Publicité (Ads)",
+    3
+   ],
+   [
+    "Photo",
     2
    ],
    [
-    "Influence",
-    1
+    "Veille",
+    2
    ],
    [
     "Newsletter / emailing",
+    2
+   ],
+   [
+    "Événementiel",
     1
    ]
   ]
  },
  "entreprises": [
   [
-   "ISCOD",
-   22
-  ],
-  [
    "Emploi DomTom",
    16
   ],
   [
-   "Tetranergy Business School Réunion",
-   3
+   "ISCOD",
+   12
   ],
   [
-   "E.Leclerc",
-   2
+   "iSCOD",
+   3
   ],
   [
    "Yumens",
@@ -305,12 +279,20 @@
    2
   ],
   [
-   "Lin. K",
-   2
+   "Audi",
+   1
   ],
   [
-   "Institut Lyfe",
-   2
+   "Choisir le Service Public",
+   1
+  ],
+  [
+   "E.Leclerc",
+   1
+  ],
+  [
+   "TERRE",
+   1
   ],
   [
    "Domia Group",
@@ -325,15 +307,11 @@
    1
   ],
   [
-   "Groupement Mousquetaires",
+   "MANPOWER",
    1
   ],
   [
    "Acadomia",
-   1
-  ],
-  [
-   "Crit",
    1
   ]
  ]
