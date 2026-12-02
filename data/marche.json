@@ -1,14 +1,14 @@
 {
- "date": "2026-12-01",
- "heure_utc": "01:18",
+ "date": "2026-12-02",
+ "heure_utc": "01:42",
  "canal": "Adzuna (API officielle, agrégateur d'offres)",
  "requete": "title_only=\"community manager\" (mots dans le titre), pays = France, tri par date, 6 pages de 50 au plus ; puis titre vérifié (« community manag… » ou « CM »)",
- "total_annonce": 1458,
- "nb_analysees": 59,
+ "total_annonce": 1287,
+ "nb_analysees": 55,
  "variantes": [
   [
    "community manager",
-   1458
+   1287
   ],
   [
    "chargé de communication",
@@ -16,27 +16,27 @@
   ],
   [
    "chargé de communication digitale",
-   132
+   130
   ],
   [
    "content manager",
-   78
+   111
   ],
   [
    "social media manager",
-   61
+   71
   ],
   [
    "influence manager",
-   27
+   36
   ],
   [
    "brand content manager",
-   8
+   12
   ],
   [
    "responsable communication digitale",
-   6
+   11
   ]
  ],
  "regions": [
@@ -45,31 +45,35 @@
    20
   ],
   [
-   "Non précisé",
-   8
-  ],
-  [
-   "DOM-TOM",
-   6
-  ],
-  [
-   "Nouvelle-Aquitaine",
-   5
-  ],
-  [
-   "Auvergne-Rhône-Alpes",
+   "Hauts-De-France",
    5
   ],
   [
    "Provence-Alpes-Côte d'Azur",
-   4
+   5
   ],
   [
    "Occitanie",
-   3
+   4
   ],
   [
-   "Centre",
+   "Non précisé",
+   4
+  ],
+  [
+   "Nouvelle-Aquitaine",
+   4
+  ],
+  [
+   "Auvergne-Rhône-Alpes",
+   4
+  ],
+  [
+   "DOM-TOM",
+   2
+  ],
+  [
+   "Normandie",
    2
   ],
   [
@@ -81,11 +85,7 @@
    2
   ],
   [
-   "Hauts-De-France",
-   1
-  ],
-  [
-   "Normandie",
+   "Centre",
    1
   ]
  ],
@@ -96,18 +96,18 @@
   ],
   [
    "Yvelines",
-   4
+   5
   ],
   [
    "Alpes-Maritimes",
+   5
+  ],
+  [
+   "Nord",
    4
   ],
   [
-   "La Réunion",
-   4
-  ],
-  [
-   "Rhône",
+   "Hauts-de-Seine",
    3
   ],
   [
@@ -115,11 +115,7 @@
    3
   ],
   [
-   "Gironde",
-   2
-  ],
-  [
-   "Hauts-de-Seine",
+   "La Réunion",
    2
   ],
   [
@@ -127,53 +123,59 @@
    2
   ],
   [
-   "Seine-Saint-Denis",
+   "Seine-Maritime",
+   2
+  ],
+  [
+   "Gironde",
    2
   ]
  ],
- "auvergne": 5,
+ "auvergne": 4,
  "puy_de_dome": 0,
  "teletravail": 1,
  "contrats": [
   [
-   "Non précisé",
-   23
-  ],
-  [
    "Alternance",
-   17
+   21
   ],
   [
    "Stage",
-   11
-  ],
-  [
-   "CDD / mission",
-   6
+   16
   ],
   [
    "CDI",
-   1
+   8
   ],
   [
-   "Freelance",
-   1
+   "Non précisé",
+   5
+  ],
+  [
+   "CDD / mission",
+   5
   ]
  ],
  "salaires": {
+  "Stage": {
+   "nb": 1,
+   "min": 6428,
+   "mediane": 6428,
+   "max": 6428
+  },
   "Non précisé": {
-   "nb": 17,
-   "min": 13890,
-   "mediane": 13890,
+   "nb": 1,
+   "min": 44080,
+   "mediane": 44080,
    "max": 44080
   }
  },
- "nb_salaires_affiches": 17,
+ "nb_salaires_affiches": 2,
  "competences": {
   "Réseaux": [
    [
     "Instagram",
-    7
+    6
    ],
    [
     "TikTok",
@@ -181,11 +183,11 @@
    ],
    [
     "Facebook",
-    6
+    4
    ],
    [
     "LinkedIn",
-    4
+    1
    ],
    [
     "Pinterest",
@@ -204,23 +206,35 @@
   ],
   "Compétences": [
    [
-    "Modération / animation",
-    19
-   ],
-   [
     "Création de contenu",
-    14
+    11
    ],
    [
-    "Reporting / KPI",
-    12
+    "Modération / animation",
+    11
    ],
    [
     "Vidéo / Reels",
+    7
+   ],
+   [
+    "Stratégie social media",
     6
    ],
    [
     "SEO",
+    5
+   ],
+   [
+    "Veille",
+    5
+   ],
+   [
+    "Publicité (Ads)",
+    4
+   ],
+   [
+    "Newsletter / emailing",
     4
    ],
    [
@@ -228,43 +242,43 @@
     3
    ],
    [
-    "Stratégie social media",
-    3
-   ],
-   [
-    "Publicité (Ads)",
-    3
-   ],
-   [
     "Photo",
-    2
+    3
    ],
    [
-    "Veille",
-    2
-   ],
-   [
-    "Newsletter / emailing",
-    2
+    "Reporting / KPI",
+    3
    ],
    [
     "Événementiel",
-    1
+    2
    ]
   ]
  },
  "entreprises": [
   [
-   "Emploi DomTom",
-   16
-  ],
-  [
    "ISCOD",
    12
   ],
   [
+   "E.LECLERC",
+   6
+  ],
+  [
    "iSCOD",
-   3
+   5
+  ],
+  [
+   "Tetranergy Business School Réunion",
+   2
+  ],
+  [
+   "THALES",
+   2
+  ],
+  [
+   "France Travail",
+   2
   ],
   [
    "Yumens",
@@ -275,43 +289,31 @@
    2
   ],
   [
-   "France Travail",
-   2
+   "Fédération Française d'Equitation",
+   1
+  ],
+  [
+   "BNP PARIBAS",
+   1
+  ],
+  [
+   "Randstad professional",
+   1
+  ],
+  [
+   "Etam",
+   1
+  ],
+  [
+   "GEODIS",
+   1
+  ],
+  [
+   "Volkswagen Group France",
+   1
   ],
   [
    "Audi",
-   1
-  ],
-  [
-   "Choisir le Service Public",
-   1
-  ],
-  [
-   "E.Leclerc",
-   1
-  ],
-  [
-   "TERRE",
-   1
-  ],
-  [
-   "Domia Group",
-   1
-  ],
-  [
-   "P&G",
-   1
-  ],
-  [
-   "Procter & Gamble",
-   1
-  ],
-  [
-   "MANPOWER",
-   1
-  ],
-  [
-   "Acadomia",
    1
   ]
  ]
