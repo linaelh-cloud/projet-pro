@@ -1,9 +1,9 @@
 {
- "date": "2026-11-26",
+ "date": "2026-12-03",
  "canal": "API Recherche d'entreprises (recherche-entreprises.api.gouv.fr)",
  "requete": "siège dans le 63, entreprises actives, NAF 73.11Z, 70.21Z, 73.12Z, 74.10Z, 59.11B",
- "total": 328,
- "avec_salaries": 108,
+ "total": 327,
+ "avec_salaries": 107,
  "par_activite": [
   [
    "Agences de publicité",
@@ -15,7 +15,7 @@
   ],
   [
    "Activités spécialisées de design",
-   65
+   64
   ],
   [
    "Production de films institutionnels et publicitaires",
@@ -70,7 +70,7 @@
  ],
  "exemples": [
   {
-   "date_extraction": "2026-11-26",
+   "date_extraction": "2026-12-03",
    "canal": "API Recherche d'entreprises (data.gouv)",
    "nom": "CENTRE FRANCE PUBLICITE (CFP)",
    "siren": "329337984",
@@ -84,7 +84,7 @@
    "fiche": "https://annuaire-entreprises.data.gouv.fr/entreprise/329337984"
   },
   {
-   "date_extraction": "2026-11-26",
+   "date_extraction": "2026-12-03",
    "canal": "API Recherche d'entreprises (data.gouv)",
    "nom": "2G PUBLICITE (2 G PUBLICITE - LE REVE DU DOGON)",
    "siren": "421840877",
@@ -98,7 +98,7 @@
    "fiche": "https://annuaire-entreprises.data.gouv.fr/entreprise/421840877"
   },
   {
-   "date_extraction": "2026-11-26",
+   "date_extraction": "2026-12-03",
    "canal": "API Recherche d'entreprises (data.gouv)",
    "nom": "QUI PLUS EST",
    "siren": "451572176",
@@ -112,7 +112,7 @@
    "fiche": "https://annuaire-entreprises.data.gouv.fr/entreprise/451572176"
   },
   {
-   "date_extraction": "2026-11-26",
+   "date_extraction": "2026-12-03",
    "canal": "API Recherche d'entreprises (data.gouv)",
    "nom": "LES COULEURS DU TEMPS",
    "siren": "487652000",
@@ -126,7 +126,7 @@
    "fiche": "https://annuaire-entreprises.data.gouv.fr/entreprise/487652000"
   },
   {
-   "date_extraction": "2026-11-26",
+   "date_extraction": "2026-12-03",
    "canal": "API Recherche d'entreprises (data.gouv)",
    "nom": "RIOT HOUSE PRODUCTION (RIOT HOUSE / KLEEK / LA PACKSHOTERIE)",
    "siren": "538949272",
@@ -140,7 +140,7 @@
    "fiche": "https://annuaire-entreprises.data.gouv.fr/entreprise/538949272"
   },
   {
-   "date_extraction": "2026-11-26",
+   "date_extraction": "2026-12-03",
    "canal": "API Recherche d'entreprises (data.gouv)",
    "nom": "THE BOSON PROJECT",
    "siren": "789508843",
@@ -154,7 +154,7 @@
    "fiche": "https://annuaire-entreprises.data.gouv.fr/entreprise/789508843"
   },
   {
-   "date_extraction": "2026-11-26",
+   "date_extraction": "2026-12-03",
    "canal": "API Recherche d'entreprises (data.gouv)",
    "nom": "CLAP AGENCY (CLAP AGENCY)",
    "siren": "919753194",
@@ -168,7 +168,7 @@
    "fiche": "https://annuaire-entreprises.data.gouv.fr/entreprise/919753194"
   },
   {
-   "date_extraction": "2026-11-26",
+   "date_extraction": "2026-12-03",
    "canal": "API Recherche d'entreprises (data.gouv)",
    "nom": "CONJONCTURE SA MARKETTING DEVELOPPEMENT (LAMARCK)",
    "siren": "318100773",
@@ -182,7 +182,7 @@
    "fiche": "https://annuaire-entreprises.data.gouv.fr/entreprise/318100773"
   },
   {
-   "date_extraction": "2026-11-26",
+   "date_extraction": "2026-12-03",
    "canal": "API Recherche d'entreprises (data.gouv)",
    "nom": "DANSNOSCOEURS (DANSNOSCOEURS)",
    "siren": "517833448",
@@ -196,7 +196,7 @@
    "fiche": "https://annuaire-entreprises.data.gouv.fr/entreprise/517833448"
   },
   {
-   "date_extraction": "2026-11-26",
+   "date_extraction": "2026-12-03",
    "canal": "API Recherche d'entreprises (data.gouv)",
    "nom": "DANYLAK ET PY PUBLICITE PEINTE",
    "siren": "338617244",
@@ -210,7 +210,7 @@
    "fiche": "https://annuaire-entreprises.data.gouv.fr/entreprise/338617244"
   },
   {
-   "date_extraction": "2026-11-26",
+   "date_extraction": "2026-12-03",
    "canal": "API Recherche d'entreprises (data.gouv)",
    "nom": "DE VISU",
    "siren": "379785637",
@@ -224,7 +224,7 @@
    "fiche": "https://annuaire-entreprises.data.gouv.fr/entreprise/379785637"
   },
   {
-   "date_extraction": "2026-11-26",
+   "date_extraction": "2026-12-03",
    "canal": "API Recherche d'entreprises (data.gouv)",
    "nom": "MOTO AXE",
    "siren": "394426795",
@@ -238,7 +238,7 @@
    "fiche": "https://annuaire-entreprises.data.gouv.fr/entreprise/394426795"
   },
   {
-   "date_extraction": "2026-11-26",
+   "date_extraction": "2026-12-03",
    "canal": "API Recherche d'entreprises (data.gouv)",
    "nom": "NECA-MONTAGE ET AFFICHAGE EN PUBLICITE",
    "siren": "317962207",
@@ -252,7 +252,7 @@
    "fiche": "https://annuaire-entreprises.data.gouv.fr/entreprise/317962207"
   },
   {
-   "date_extraction": "2026-11-26",
+   "date_extraction": "2026-12-03",
    "canal": "API Recherche d'entreprises (data.gouv)",
    "nom": "OCTOPUS COMMUNICATION",
    "siren": "539356154",
@@ -266,7 +266,7 @@
    "fiche": "https://annuaire-entreprises.data.gouv.fr/entreprise/539356154"
   },
   {
-   "date_extraction": "2026-11-26",
+   "date_extraction": "2026-12-03",
    "canal": "API Recherche d'entreprises (data.gouv)",
    "nom": "OPPIDUM COMMUNICATION",
    "siren": "502181969",
@@ -280,7 +280,7 @@
    "fiche": "https://annuaire-entreprises.data.gouv.fr/entreprise/502181969"
   },
   {
-   "date_extraction": "2026-11-26",
+   "date_extraction": "2026-12-03",
    "canal": "API Recherche d'entreprises (data.gouv)",
    "nom": "SESIOM (SES)",
    "siren": "914528005",
@@ -294,7 +294,7 @@
    "fiche": "https://annuaire-entreprises.data.gouv.fr/entreprise/914528005"
   },
   {
-   "date_extraction": "2026-11-26",
+   "date_extraction": "2026-12-03",
    "canal": "API Recherche d'entreprises (data.gouv)",
    "nom": "SOCIETE DE PUBLICITE CASTELPONTINE ET ENSEIGNES (SPC ENSEIGNES)",
    "siren": "889213088",
@@ -308,7 +308,7 @@
    "fiche": "https://annuaire-entreprises.data.gouv.fr/entreprise/889213088"
   },
   {
-   "date_extraction": "2026-11-26",
+   "date_extraction": "2026-12-03",
    "canal": "API Recherche d'entreprises (data.gouv)",
    "nom": "TEKATE PRODUCTION (EN VRAI)",
    "siren": "913079216",
@@ -322,7 +322,7 @@
    "fiche": "https://annuaire-entreprises.data.gouv.fr/entreprise/913079216"
   },
   {
-   "date_extraction": "2026-11-26",
+   "date_extraction": "2026-12-03",
    "canal": "API Recherche d'entreprises (data.gouv)",
    "nom": "VICE VERSA (VICE VERSA)",
    "siren": "887981140",
@@ -336,7 +336,7 @@
    "fiche": "https://annuaire-entreprises.data.gouv.fr/entreprise/887981140"
   },
   {
-   "date_extraction": "2026-11-26",
+   "date_extraction": "2026-12-03",
    "canal": "API Recherche d'entreprises (data.gouv)",
    "nom": "VINGT DEUX",
    "siren": "853249621",
@@ -350,7 +350,7 @@
    "fiche": "https://annuaire-entreprises.data.gouv.fr/entreprise/853249621"
   },
   {
-   "date_extraction": "2026-11-26",
+   "date_extraction": "2026-12-03",
    "canal": "API Recherche d'entreprises (data.gouv)",
    "nom": "2 D (COMM 360)",
    "siren": "832175012",
@@ -364,7 +364,7 @@
    "fiche": "https://annuaire-entreprises.data.gouv.fr/entreprise/832175012"
   },
   {
-   "date_extraction": "2026-11-26",
+   "date_extraction": "2026-12-03",
    "canal": "API Recherche d'entreprises (data.gouv)",
    "nom": "AGENCE CHARLIE (AGENCE CHARLIE)",
    "siren": "953195005",
@@ -378,7 +378,7 @@
    "fiche": "https://annuaire-entreprises.data.gouv.fr/entreprise/953195005"
   },
   {
-   "date_extraction": "2026-11-26",
+   "date_extraction": "2026-12-03",
    "canal": "API Recherche d'entreprises (data.gouv)",
    "nom": "AGM COMMUNICATION",
    "siren": "421699935",
@@ -392,7 +392,7 @@
    "fiche": "https://annuaire-entreprises.data.gouv.fr/entreprise/421699935"
   },
   {
-   "date_extraction": "2026-11-26",
+   "date_extraction": "2026-12-03",
    "canal": "API Recherche d'entreprises (data.gouv)",
    "nom": "ATALANTE PRODUCTIONS",
    "siren": "384922837",
@@ -406,7 +406,7 @@
    "fiche": "https://annuaire-entreprises.data.gouv.fr/entreprise/384922837"
   },
   {
-   "date_extraction": "2026-11-26",
+   "date_extraction": "2026-12-03",
    "canal": "API Recherche d'entreprises (data.gouv)",
    "nom": "BISCUIT PRODUCTION (BISCUIT PRODUCTION)",
    "siren": "802483461",
@@ -1167,15 +1167,6 @@
    "effectif": "1-2",
    "date_creation": "2012-01-01",
    "fiche": "https://annuaire-entreprises.data.gouv.fr/entreprise/539732784"
-  },
-  {
-   "nom": "JULIE MONTBRIZON ARCHITECTURE D'INTERIEUR",
-   "siren": "984630574",
-   "activite": "Activités spécialisées de design",
-   "commune": "CULHAT",
-   "effectif": "1-2",
-   "date_creation": "2024-02-14",
-   "fiche": "https://annuaire-entreprises.data.gouv.fr/entreprise/984630574"
   },
   {
    "nom": "KANTI",
@@ -2139,6 +2130,15 @@
    "effectif": "Non renseigné",
    "date_creation": "2026-02-16",
    "fiche": "https://annuaire-entreprises.data.gouv.fr/entreprise/101310050"
+  },
+  {
+   "nom": "EXCEPTION (EXCEPTION DESIGN)",
+   "siren": "993600568",
+   "activite": "Activités spécialisées de design",
+   "commune": "CLERMONT-FERRAND",
+   "effectif": "Non renseigné",
+   "date_creation": "2025-11-04",
+   "fiche": "https://annuaire-entreprises.data.gouv.fr/entreprise/993600568"
   },
   {
    "nom": "F2C",
@@ -3120,15 +3120,6 @@
    "effectif": "Non renseigné",
    "date_creation": "2021-03-02",
    "fiche": "https://annuaire-entreprises.data.gouv.fr/entreprise/894862077"
-  },
-  {
-   "nom": "STORVYA",
-   "siren": "993534080",
-   "activite": "Activités spécialisées de design",
-   "commune": "CLERMONT-FERRAND",
-   "effectif": "Non renseigné",
-   "date_creation": "2025-11-01",
-   "fiche": "https://annuaire-entreprises.data.gouv.fr/entreprise/993534080"
   },
   {
    "nom": "STUDIIO COCO",

@@ -1,193 +1,201 @@
 {
- "date": "2026-12-02",
- "heure_utc": "01:42",
+ "date": "2026-12-03",
+ "heure_utc": "02:00",
  "canal": "Adzuna (API officielle, agrégateur d'offres)",
  "requete": "title_only=\"community manager\" (mots dans le titre), pays = France, tri par date, 6 pages de 50 au plus ; puis titre vérifié (« community manag… » ou « CM »)",
- "total_annonce": 1287,
- "nb_analysees": 55,
+ "total_annonce": 1197,
+ "nb_analysees": 72,
  "variantes": [
   [
-   "community manager",
-   1287
+   "chargé de communication",
+   1239
   ],
   [
-   "chargé de communication",
-   1160
+   "community manager",
+   1197
   ],
   [
    "chargé de communication digitale",
-   130
+   149
   ],
   [
    "content manager",
-   111
+   78
   ],
   [
    "social media manager",
-   71
+   66
   ],
   [
    "influence manager",
-   36
+   26
   ],
   [
    "brand content manager",
-   12
+   8
   ],
   [
    "responsable communication digitale",
-   11
+   8
   ]
  ],
  "regions": [
   [
    "Ile-de-France",
-   20
-  ],
-  [
-   "Hauts-De-France",
-   5
-  ],
-  [
-   "Provence-Alpes-Côte d'Azur",
-   5
-  ],
-  [
-   "Occitanie",
-   4
-  ],
-  [
-   "Non précisé",
-   4
+   25
   ],
   [
    "Nouvelle-Aquitaine",
-   4
+   7
   ],
   [
-   "Auvergne-Rhône-Alpes",
-   4
+   "Hauts-De-France",
+   7
+  ],
+  [
+   "Provence-Alpes-Côte d'Azur",
+   7
+  ],
+  [
+   "Occitanie",
+   6
   ],
   [
    "DOM-TOM",
-   2
+   6
   ],
   [
-   "Normandie",
-   2
+   "Auvergne-Rhône-Alpes",
+   6
   ],
   [
    "Bretagne",
-   2
+   3
   ],
   [
-   "Pays de la Loire",
-   2
+   "Non précisé",
+   3
   ],
   [
    "Centre",
+   1
+  ],
+  [
+   "Normandie",
    1
   ]
  ],
  "departements": [
   [
    "Paris",
-   6
+   11
   ],
   [
    "Yvelines",
    5
   ],
   [
-   "Alpes-Maritimes",
+   "La Réunion",
    5
+  ],
+  [
+   "Gironde",
+   4
+  ],
+  [
+   "Hauts-de-Seine",
+   4
   ],
   [
    "Nord",
    4
   ],
   [
-   "Hauts-de-Seine",
-   3
+   "Alpes-Maritimes",
+   4
   ],
   [
-   "Essonne",
-   3
+   "Rhône",
+   4
   ],
   [
-   "La Réunion",
-   2
+   "Pas-de-Calais",
+   3
   ],
   [
    "Haute-Vienne",
-   2
-  ],
-  [
-   "Seine-Maritime",
-   2
-  ],
-  [
-   "Gironde",
-   2
+   3
   ]
  ],
- "auvergne": 4,
+ "auvergne": 6,
  "puy_de_dome": 0,
  "teletravail": 1,
  "contrats": [
   [
-   "Alternance",
-   21
+   "Stage",
+   33
   ],
   [
-   "Stage",
-   16
+   "Alternance",
+   13
+  ],
+  [
+   "Non précisé",
+   11
   ],
   [
    "CDI",
    8
   ],
   [
-   "Non précisé",
-   5
-  ],
-  [
    "CDD / mission",
-   5
+   7
   ]
  ],
  "salaires": {
+  "CDD / mission": {
+   "nb": 2,
+   "min": 8196,
+   "mediane": 19284,
+   "max": 19284
+  },
   "Stage": {
-   "nb": 1,
+   "nb": 2,
    "min": 6428,
-   "mediane": 6428,
-   "max": 6428
+   "mediane": 20100,
+   "max": 20100
+  },
+  "CDI": {
+   "nb": 1,
+   "min": 26400,
+   "mediane": 26400,
+   "max": 26400
   },
   "Non précisé": {
-   "nb": 1,
-   "min": 44080,
-   "mediane": 44080,
+   "nb": 4,
+   "min": 27000,
+   "mediane": 31500,
    "max": 44080
   }
  },
- "nb_salaires_affiches": 2,
+ "nb_salaires_affiches": 9,
  "competences": {
   "Réseaux": [
    [
     "Instagram",
-    6
+    8
    ],
    [
     "TikTok",
-    6
+    7
    ],
    [
     "Facebook",
-    4
+    7
    ],
    [
     "LinkedIn",
-    1
+    3
    ],
    [
     "Pinterest",
@@ -200,6 +208,10 @@
     2
    ],
    [
+    "CapCut",
+    1
+   ],
+   [
     "ChatGPT / IA générative",
     1
    ]
@@ -207,73 +219,101 @@
   "Compétences": [
    [
     "Création de contenu",
-    11
-   ],
-   [
-    "Modération / animation",
-    11
+    25
    ],
    [
     "Vidéo / Reels",
-    7
+    15
    ],
    [
-    "Stratégie social media",
-    6
+    "Modération / animation",
+    14
    ],
    [
-    "SEO",
-    5
+    "Rédaction",
+    8
    ],
    [
     "Veille",
+    7
+   ],
+   [
+    "Photo",
+    6
+   ],
+   [
+    "Reporting / KPI",
+    6
+   ],
+   [
+    "Stratégie social media",
+    5
+   ],
+   [
+    "Newsletter / emailing",
+    5
+   ],
+   [
+    "Événementiel",
     5
    ],
    [
     "Publicité (Ads)",
-    4
-   ],
-   [
-    "Newsletter / emailing",
-    4
-   ],
-   [
-    "Rédaction",
     3
    ],
    [
-    "Photo",
-    3
-   ],
-   [
-    "Reporting / KPI",
-    3
-   ],
-   [
-    "Événementiel",
+    "SEO",
     2
+   ],
+   [
+    "Influence",
+    1
    ]
   ]
  },
  "entreprises": [
   [
    "ISCOD",
-   12
-  ],
-  [
-   "E.LECLERC",
    6
   ],
   [
-   "iSCOD",
+   "E.LECLERC",
    5
   ],
   [
+   "Yumens",
+   4
+  ],
+  [
    "Tetranergy Business School Réunion",
-   2
+   4
+  ],
+  [
+   "iSCOD",
+   4
   ],
   [
    "THALES",
+   3
+  ],
+  [
+   "Fonction publique Territoriale",
+   2
+  ],
+  [
+   "Audi",
+   2
+  ],
+  [
+   "Randstad professional",
+   2
+  ],
+  [
+   "mateam",
+   2
+  ],
+  [
+   "SCI MASS IMMO",
    2
   ],
   [
@@ -281,39 +321,15 @@
    2
   ],
   [
-   "Yumens",
+   "Institut Lyfe",
    2
-  ],
-  [
-   "Thales",
-   2
-  ],
-  [
-   "Fédération Française d'Equitation",
-   1
-  ],
-  [
-   "BNP PARIBAS",
-   1
-  ],
-  [
-   "Randstad professional",
-   1
-  ],
-  [
-   "Etam",
-   1
   ],
   [
    "GEODIS",
    1
   ],
   [
-   "Volkswagen Group France",
-   1
-  ],
-  [
-   "Audi",
+   "Crédit Agricole Nord Midi Pyrénées",
    1
   ]
  ]
