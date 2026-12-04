@@ -1,193 +1,203 @@
 {
- "date": "2026-12-03",
- "heure_utc": "02:00",
+ "date": "2026-12-04",
+ "heure_utc": "01:59",
  "canal": "Adzuna (API officielle, agrégateur d'offres)",
  "requete": "title_only=\"community manager\" (mots dans le titre), pays = France, tri par date, 6 pages de 50 au plus ; puis titre vérifié (« community manag… » ou « CM »)",
- "total_annonce": 1197,
- "nb_analysees": 72,
+ "total_annonce": 1277,
+ "nb_analysees": 63,
  "variantes": [
   [
    "chargé de communication",
-   1239
+   1474
   ],
   [
    "community manager",
-   1197
+   1277
   ],
   [
    "chargé de communication digitale",
-   149
+   187
+  ],
+  [
+   "social media manager",
+   79
   ],
   [
    "content manager",
    78
   ],
   [
-   "social media manager",
-   66
-  ],
-  [
    "influence manager",
-   26
+   25
   ],
   [
    "brand content manager",
-   8
+   11
   ],
   [
    "responsable communication digitale",
-   8
+   9
   ]
  ],
  "regions": [
   [
    "Ile-de-France",
-   25
+   15
   ],
   [
-   "Nouvelle-Aquitaine",
+   "Pays de la Loire",
    7
   ],
   [
-   "Hauts-De-France",
-   7
-  ],
-  [
-   "Provence-Alpes-Côte d'Azur",
-   7
-  ],
-  [
-   "Occitanie",
-   6
-  ],
-  [
-   "DOM-TOM",
-   6
-  ],
-  [
-   "Auvergne-Rhône-Alpes",
+   "Non précisé",
    6
   ],
   [
    "Bretagne",
-   3
-  ],
-  [
-   "Non précisé",
-   3
-  ],
-  [
-   "Centre",
-   1
+   5
   ],
   [
    "Normandie",
-   1
+   5
+  ],
+  [
+   "Hauts-De-France",
+   5
+  ],
+  [
+   "Nouvelle-Aquitaine",
+   5
+  ],
+  [
+   "Provence-Alpes-Côte d'Azur",
+   4
+  ],
+  [
+   "Centre",
+   4
+  ],
+  [
+   "Occitanie",
+   3
+  ],
+  [
+   "DOM-TOM",
+   2
+  ],
+  [
+   "Auvergne-Rhône-Alpes",
+   2
   ]
  ],
  "departements": [
   [
    "Paris",
-   11
+   7
+  ],
+  [
+   "Loire-Atlantique",
+   6
+  ],
+  [
+   "Ille-et-Vilaine",
+   5
   ],
   [
    "Yvelines",
    5
   ],
   [
-   "La Réunion",
-   5
+   "Hautes-Pyrénées",
+   3
+  ],
+  [
+   "Calvados",
+   3
   ],
   [
    "Gironde",
-   4
-  ],
-  [
-   "Hauts-de-Seine",
-   4
+   3
   ],
   [
    "Nord",
-   4
-  ],
-  [
-   "Alpes-Maritimes",
-   4
-  ],
-  [
-   "Rhône",
-   4
-  ],
-  [
-   "Pas-de-Calais",
    3
   ],
   [
-   "Haute-Vienne",
-   3
+   "Bouches-du-Rhône",
+   2
+  ],
+  [
+   "Loiret",
+   2
   ]
  ],
- "auvergne": 6,
+ "auvergne": 2,
  "puy_de_dome": 0,
- "teletravail": 1,
+ "teletravail": 0,
  "contrats": [
   [
-   "Stage",
-   33
-  ],
-  [
    "Alternance",
-   13
+   24
   ],
   [
-   "Non précisé",
-   11
+   "Stage",
+   16
   ],
   [
    "CDI",
-   8
+   12
   ],
   [
    "CDD / mission",
-   7
+   6
+  ],
+  [
+   "Non précisé",
+   5
   ]
  ],
  "salaires": {
-  "CDD / mission": {
-   "nb": 2,
-   "min": 8196,
-   "mediane": 19284,
-   "max": 19284
-  },
-  "Stage": {
-   "nb": 2,
-   "min": 6428,
-   "mediane": 20100,
-   "max": 20100
-  },
   "CDI": {
    "nb": 1,
    "min": 26400,
    "mediane": 26400,
    "max": 26400
   },
+  "Alternance": {
+   "nb": 11,
+   "min": 13200,
+   "mediane": 22404,
+   "max": 28800
+  },
   "Non précisé": {
-   "nb": 4,
-   "min": 27000,
-   "mediane": 31500,
+   "nb": 2,
+   "min": 24600,
+   "mediane": 44080,
    "max": 44080
+  },
+  "CDD / mission": {
+   "nb": 2,
+   "min": 8196,
+   "mediane": 31500,
+   "max": 31500
+  },
+  "Stage": {
+   "nb": 1,
+   "min": 6428,
+   "mediane": 6428,
+   "max": 6428
   }
  },
- "nb_salaires_affiches": 9,
+ "nb_salaires_affiches": 17,
  "competences": {
   "Réseaux": [
    [
-    "Instagram",
-    8
+    "TikTok",
+    9
    ],
    [
-    "TikTok",
-    7
+    "Instagram",
+    8
    ],
    [
     "Facebook",
@@ -195,10 +205,18 @@
    ],
    [
     "LinkedIn",
-    3
+    2
+   ],
+   [
+    "X / Twitter",
+    1
    ],
    [
     "Pinterest",
+    1
+   ],
+   [
+    "Snapchat",
     1
    ]
   ],
@@ -208,10 +226,6 @@
     2
    ],
    [
-    "CapCut",
-    1
-   ],
-   [
     "ChatGPT / IA générative",
     1
    ]
@@ -219,89 +233,81 @@
   "Compétences": [
    [
     "Création de contenu",
-    25
-   ],
-   [
-    "Vidéo / Reels",
-    15
+    29
    ],
    [
     "Modération / animation",
-    14
+    22
+   ],
+   [
+    "Vidéo / Reels",
+    18
+   ],
+   [
+    "Stratégie social media",
+    17
    ],
    [
     "Rédaction",
     8
    ],
    [
-    "Veille",
+    "Événementiel",
     7
    ],
    [
+    "Veille",
+    6
+   ],
+   [
     "Photo",
-    6
-   ],
-   [
-    "Reporting / KPI",
-    6
-   ],
-   [
-    "Stratégie social media",
-    5
-   ],
-   [
-    "Newsletter / emailing",
-    5
-   ],
-   [
-    "Événementiel",
     5
    ],
    [
     "Publicité (Ads)",
-    3
+    5
+   ],
+   [
+    "Reporting / KPI",
+    4
+   ],
+   [
+    "Newsletter / emailing",
+    4
    ],
    [
     "SEO",
-    2
-   ],
-   [
-    "Influence",
-    1
+    3
    ]
   ]
  },
  "entreprises": [
   [
-   "ISCOD",
-   6
-  ],
-  [
-   "E.LECLERC",
+   "Nantes Metropole",
    5
   ],
   [
-   "Yumens",
+   "Totem",
+   5
+  ],
+  [
+   "ISCOD",
    4
   ],
   [
-   "Tetranergy Business School Réunion",
+   "E.LECLERC",
    4
   ],
   [
-   "iSCOD",
-   4
+   "E2SE Communication",
+   3
   ],
   [
    "THALES",
    3
   ],
   [
-   "Fonction publique Territoriale",
-   2
-  ],
-  [
-   "Audi",
+   "CFA WEC",
    2
   ],
   [
@@ -309,27 +315,31 @@
    2
   ],
   [
-   "mateam",
+   "Tetranergy Business School Réunion",
    2
   ],
   [
-   "SCI MASS IMMO",
+   "Yumens",
    2
   ],
   [
-   "France Travail",
-   2
-  ],
-  [
-   "Institut Lyfe",
-   2
-  ],
-  [
-   "GEODIS",
+   "Region des Pays de la Loire",
    1
   ],
   [
-   "Crédit Agricole Nord Midi Pyrénées",
+   "Brique House Brewery",
+   1
+  ],
+  [
+   "Crit",
+   1
+  ],
+  [
+   "Mindoza",
+   1
+  ],
+  [
+   "CBS Rouen",
    1
   ]
  ]
