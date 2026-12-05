@@ -1,59 +1,67 @@
 {
- "date": "2026-12-04",
- "heure_utc": "01:59",
+ "date": "2026-12-05",
+ "heure_utc": "01:02",
  "canal": "Adzuna (API officielle, agrégateur d'offres)",
  "requete": "title_only=\"community manager\" (mots dans le titre), pays = France, tri par date, 6 pages de 50 au plus ; puis titre vérifié (« community manag… » ou « CM »)",
- "total_annonce": 1277,
- "nb_analysees": 63,
+ "total_annonce": 1301,
+ "nb_analysees": 64,
  "variantes": [
   [
    "chargé de communication",
-   1474
+   1475
   ],
   [
    "community manager",
-   1277
+   1301
   ],
   [
    "chargé de communication digitale",
-   187
-  ],
-  [
-   "social media manager",
-   79
+   186
   ],
   [
    "content manager",
-   78
+   122
+  ],
+  [
+   "social media manager",
+   94
   ],
   [
    "influence manager",
-   25
+   36
   ],
   [
    "brand content manager",
-   11
+   15
   ],
   [
    "responsable communication digitale",
-   9
+   12
   ]
  ],
  "regions": [
   [
    "Ile-de-France",
-   15
+   12
   ],
   [
    "Pays de la Loire",
-   7
+   11
   ],
   [
-   "Non précisé",
+   "Provence-Alpes-Côte d'Azur",
    6
   ],
   [
-   "Bretagne",
+   "Nouvelle-Aquitaine",
+   5
+  ],
+  [
+   "Non précisé",
+   5
+  ],
+  [
+   "Occitanie",
    5
   ],
   [
@@ -61,15 +69,7 @@
    5
   ],
   [
-   "Hauts-De-France",
-   5
-  ],
-  [
-   "Nouvelle-Aquitaine",
-   5
-  ],
-  [
-   "Provence-Alpes-Côte d'Azur",
+   "Bretagne",
    4
   ],
   [
@@ -77,8 +77,8 @@
    4
   ],
   [
-   "Occitanie",
-   3
+   "Hauts-De-France",
+   4
   ],
   [
    "DOM-TOM",
@@ -86,32 +86,32 @@
   ],
   [
    "Auvergne-Rhône-Alpes",
-   2
+   1
   ]
  ],
  "departements": [
+  [
+   "Loire-Atlantique",
+   9
+  ],
   [
    "Paris",
    7
   ],
   [
-   "Loire-Atlantique",
-   6
+   "Bouches-du-Rhône",
+   5
   ],
   [
    "Ille-et-Vilaine",
-   5
-  ],
-  [
-   "Yvelines",
-   5
+   4
   ],
   [
    "Hautes-Pyrénées",
    3
   ],
   [
-   "Calvados",
+   "Seine-Saint-Denis",
    3
   ],
   [
@@ -119,55 +119,55 @@
    3
   ],
   [
-   "Nord",
-   3
-  ],
-  [
-   "Bouches-du-Rhône",
+   "Seine-Maritime",
    2
   ],
   [
    "Loiret",
    2
+  ],
+  [
+   "Calvados",
+   2
   ]
  ],
- "auvergne": 2,
+ "auvergne": 1,
  "puy_de_dome": 0,
  "teletravail": 0,
  "contrats": [
   [
    "Alternance",
-   24
+   22
   ],
   [
    "Stage",
-   16
+   14
   ],
   [
    "CDI",
-   12
+   14
   ],
   [
    "CDD / mission",
-   6
+   8
   ],
   [
    "Non précisé",
-   5
+   6
   ]
  ],
  "salaires": {
-  "CDI": {
-   "nb": 1,
-   "min": 26400,
-   "mediane": 26400,
-   "max": 26400
-  },
   "Alternance": {
    "nb": 11,
    "min": 13200,
    "mediane": 22404,
    "max": 28800
+  },
+  "Stage": {
+   "nb": 1,
+   "min": 6428,
+   "mediane": 6428,
+   "max": 6428
   },
   "Non précisé": {
    "nb": 2,
@@ -181,31 +181,35 @@
    "mediane": 31500,
    "max": 31500
   },
-  "Stage": {
-   "nb": 1,
-   "min": 6428,
-   "mediane": 6428,
-   "max": 6428
+  "CDI": {
+   "nb": 2,
+   "min": 26400,
+   "mediane": 37000,
+   "max": 37000
   }
  },
- "nb_salaires_affiches": 17,
+ "nb_salaires_affiches": 18,
  "competences": {
   "Réseaux": [
    [
     "TikTok",
-    9
-   ],
-   [
-    "Instagram",
-    8
-   ],
-   [
-    "Facebook",
     7
    ],
    [
+    "Facebook",
+    6
+   ],
+   [
+    "Instagram",
+    5
+   ],
+   [
     "LinkedIn",
-    2
+    1
+   ],
+   [
+    "YouTube",
+    1
    ],
    [
     "X / Twitter",
@@ -223,21 +227,17 @@
   "Outils": [
    [
     "Excel",
-    2
-   ],
-   [
-    "ChatGPT / IA générative",
     1
    ]
   ],
   "Compétences": [
    [
     "Création de contenu",
-    29
+    31
    ],
    [
     "Modération / animation",
-    22
+    23
    ],
    [
     "Vidéo / Reels",
@@ -245,45 +245,53 @@
    ],
    [
     "Stratégie social media",
-    17
-   ],
-   [
-    "Rédaction",
-    8
+    18
    ],
    [
     "Événementiel",
-    7
-   ],
-   [
-    "Veille",
-    6
+    10
    ],
    [
     "Photo",
+    7
+   ],
+   [
+    "Rédaction",
+    6
+   ],
+   [
+    "Newsletter / emailing",
     5
    ],
    [
     "Publicité (Ads)",
-    5
+    4
+   ],
+   [
+    "Veille",
+    3
    ],
    [
     "Reporting / KPI",
-    4
-   ],
-   [
-    "Newsletter / emailing",
-    4
+    3
    ],
    [
     "SEO",
-    3
+    1
    ]
   ]
  },
  "entreprises": [
   [
    "Nantes Metropole",
+   6
+  ],
+  [
+   "ISCOD",
+   5
+  ],
+  [
+   "E.LECLERC",
    5
   ],
   [
@@ -291,23 +299,11 @@
    5
   ],
   [
-   "ISCOD",
-   4
-  ],
-  [
-   "E.LECLERC",
-   4
+   "Fonction publique Territoriale",
+   3
   ],
   [
    "E2SE Communication",
-   3
-  ],
-  [
-   "THALES",
-   3
-  ],
-  [
-   "CFA WEC",
    2
   ],
   [
@@ -319,8 +315,24 @@
    2
   ],
   [
-   "Yumens",
+   "THALES",
    2
+  ],
+  [
+   "Irium Software",
+   1
+  ],
+  [
+   "Region Pays De La Loire",
+   1
+  ],
+  [
+   "CONSEIL REGIONAL PAYS DE LA LOIRE",
+   1
+  ],
+  [
+   "V and B Group",
+   1
   ],
   [
    "Region des Pays de la Loire",
@@ -328,18 +340,6 @@
   ],
   [
    "Brique House Brewery",
-   1
-  ],
-  [
-   "Crit",
-   1
-  ],
-  [
-   "Mindoza",
-   1
-  ],
-  [
-   "CBS Rouen",
    1
   ]
  ]
