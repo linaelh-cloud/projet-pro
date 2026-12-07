@@ -1,22 +1,22 @@
 {
- "date": "2026-12-06",
+ "date": "2026-12-07",
  "heure_utc": "00:51",
  "canal": "Adzuna (API officielle, agrégateur d'offres)",
  "requete": "title_only=\"community manager\" (mots dans le titre), pays = France, tri par date, 6 pages de 50 au plus ; puis titre vérifié (« community manag… » ou « CM »)",
- "total_annonce": 1441,
- "nb_analysees": 88,
+ "total_annonce": 1542,
+ "nb_analysees": 80,
  "variantes": [
   [
    "chargé de communication",
-   1570
+   1636
   ],
   [
    "community manager",
-   1441
+   1542
   ],
   [
    "chargé de communication digitale",
-   202
+   209
   ],
   [
    "content manager",
@@ -32,11 +32,11 @@
   ],
   [
    "brand content manager",
-   15
+   14
   ],
   [
    "responsable communication digitale",
-   13
+   14
   ]
  ],
  "regions": [
@@ -46,18 +46,22 @@
   ],
   [
    "Pays de la Loire",
-   14
-  ],
-  [
-   "Provence-Alpes-Côte d'Azur",
-   8
-  ],
-  [
-   "Occitanie",
-   8
+   15
   ],
   [
    "Non précisé",
+   9
+  ],
+  [
+   "Auvergne-Rhône-Alpes",
+   7
+  ],
+  [
+   "Provence-Alpes-Côte d'Azur",
+   7
+  ],
+  [
+   "Occitanie",
    6
   ],
   [
@@ -66,150 +70,126 @@
   ],
   [
    "Normandie",
-   5
+   3
   ],
   [
    "Bretagne",
-   5
-  ],
-  [
-   "Auvergne-Rhône-Alpes",
-   4
-  ],
-  [
-   "Centre",
-   4
-  ],
-  [
-   "Nouvelle-Aquitaine",
-   3
+   2
   ],
   [
    "Grand-Est",
    1
   ],
   [
-   "DOM-TOM",
+   "Nouvelle-Aquitaine",
    1
   ]
  ],
  "departements": [
   [
    "Loire-Atlantique",
-   12
+   13
   ],
   [
    "Paris",
-   10
+   9
+  ],
+  [
+   "Hauts-de-Seine",
+   6
   ],
   [
    "Bouches-du-Rhône",
    6
   ],
   [
-   "Ille-et-Vilaine",
-   5
-  ],
-  [
-   "Hautes-Pyrénées",
-   5
-  ],
-  [
    "Val-de-Marne",
    4
-  ],
-  [
-   "Yvelines",
-   4
-  ],
-  [
-   "Hauts-de-Seine",
-   3
   ],
   [
    "Calvados",
    3
   ],
   [
+   "Yvelines",
+   3
+  ],
+  [
    "Nord",
    3
+  ],
+  [
+   "Haute-Savoie",
+   2
+  ],
+  [
+   "Pas-de-Calais",
+   2
   ]
  ],
- "auvergne": 4,
+ "auvergne": 7,
  "puy_de_dome": 0,
  "teletravail": 0,
  "contrats": [
   [
    "Stage",
-   27
+   38
   ],
   [
    "Alternance",
-   24
-  ],
-  [
-   "CDI",
-   15
+   13
   ],
   [
    "Non précisé",
    12
   ],
   [
-   "CDD / mission",
+   "CDI",
    10
+  ],
+  [
+   "CDD / mission",
+   7
   ]
  ],
  "salaires": {
-  "CDD / mission": {
-   "nb": 2,
-   "min": 8196,
-   "mediane": 31500,
-   "max": 31500
-  },
-  "Stage": {
-   "nb": 1,
-   "min": 6428,
-   "mediane": 6428,
-   "max": 6428
-  },
   "Non précisé": {
-   "nb": 6,
-   "min": 24600,
-   "mediane": 31500,
+   "nb": 7,
+   "min": 8035,
+   "mediane": 30200,
    "max": 59400
   },
-  "Alternance": {
-   "nb": 11,
-   "min": 13200,
-   "mediane": 22404,
-   "max": 28800
-  },
   "CDI": {
-   "nb": 2,
-   "min": 26400,
+   "nb": 1,
+   "min": 37000,
    "mediane": 37000,
    "max": 37000
+  },
+  "Alternance": {
+   "nb": 1,
+   "min": 14454,
+   "mediane": 14454,
+   "max": 14454
   }
  },
- "nb_salaires_affiches": 23,
+ "nb_salaires_affiches": 10,
  "competences": {
   "Réseaux": [
    [
-    "TikTok",
-    14
-   ],
-   [
     "Instagram",
-    12
+    15
    ],
    [
     "Facebook",
+    13
+   ],
+   [
+    "TikTok",
     12
    ],
    [
     "LinkedIn",
-    3
+    7
    ],
    [
     "YouTube",
@@ -217,14 +197,18 @@
    ],
    [
     "X / Twitter",
-    2
+    1
    ],
    [
     "Snapchat",
-    2
+    1
    ]
   ],
   "Outils": [
+   [
+    "Excel",
+    1
+   ],
    [
     "ChatGPT / IA générative",
     1
@@ -233,50 +217,46 @@
   "Compétences": [
    [
     "Création de contenu",
-    40
-   ],
-   [
-    "Modération / animation",
-    29
+    37
    ],
    [
     "Stratégie social media",
-    27
+    22
+   ],
+   [
+    "Modération / animation",
+    22
    ],
    [
     "Vidéo / Reels",
-    24
-   ],
-   [
-    "Événementiel",
-    12
-   ],
-   [
-    "Photo",
-    11
+    20
    ],
    [
     "Rédaction",
-    9
+    13
+   ],
+   [
+    "Photo",
+    6
+   ],
+   [
+    "Événementiel",
+    5
    ],
    [
     "Veille",
-    6
+    3
    ],
    [
     "Reporting / KPI",
-    6
-   ],
-   [
-    "Publicité (Ads)",
     3
    ],
    [
     "Newsletter / emailing",
-    3
+    2
    ],
    [
-    "SEO",
+    "Publicité (Ads)",
     1
    ]
   ]
@@ -284,47 +264,55 @@
  "entreprises": [
   [
    "Stage",
-   12
+   32
   ],
   [
    "Nantes Metropole",
    6
   ],
   [
-   "ISCOD",
-   6
-  ],
-  [
-   "E.LECLERC",
-   5
-  ],
-  [
-   "Totem",
-   5
-  ],
-  [
    "Fonction Publique Territoriale",
-   3
+   4
   ],
   [
-   "Fonction publique Territoriale",
-   3
+   "ISCOD",
+   4
+  ],
+  [
+   "Ville d'Annecy",
+   2
+  ],
+  [
+   "E.Leclerc",
+   2
   ],
   [
    "Fnac Darty",
    2
   ],
   [
-   "Lin. K",
+   "Fonction publique Territoriale",
    2
   ],
   [
-   "E2SE Communication",
-   2
+   "Pennylane SAS",
+   1
   ],
   [
-   "Randstad professional",
-   2
+   "La Réserve Estérel",
+   1
+  ],
+  [
+   "GEODIS",
+   1
+  ],
+  [
+   "Hiry",
+   1
+  ],
+  [
+   "ECG",
+   1
   ],
   [
    "CTX Lab",
@@ -332,14 +320,6 @@
   ],
   [
    "Domaine Saint Clair",
-   1
-  ],
-  [
-   "iGO Solutions",
-   1
-  ],
-  [
-   "GROUPE BEAUMANOIR",
    1
   ]
  ]
