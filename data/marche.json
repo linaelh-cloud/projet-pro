@@ -1,48 +1,48 @@
 {
- "date": "2026-12-07",
- "heure_utc": "00:51",
+ "date": "2026-12-08",
+ "heure_utc": "00:56",
  "canal": "Adzuna (API officielle, agrégateur d'offres)",
  "requete": "title_only=\"community manager\" (mots dans le titre), pays = France, tri par date, 6 pages de 50 au plus ; puis titre vérifié (« community manag… » ou « CM »)",
- "total_annonce": 1542,
- "nb_analysees": 80,
+ "total_annonce": 1527,
+ "nb_analysees": 83,
  "variantes": [
   [
-   "chargé de communication",
-   1636
+   "community manager",
+   1527
   ],
   [
-   "community manager",
-   1542
+   "chargé de communication",
+   1230
   ],
   [
    "chargé de communication digitale",
-   209
+   148
   ],
   [
    "content manager",
-   127
+   81
   ],
   [
    "social media manager",
-   101
+   75
   ],
   [
    "influence manager",
-   38
+   26
   ],
   [
    "brand content manager",
-   14
+   9
   ],
   [
    "responsable communication digitale",
-   14
+   9
   ]
  ],
  "regions": [
   [
    "Ile-de-France",
-   24
+   27
   ],
   [
    "Pays de la Loire",
@@ -50,22 +50,18 @@
   ],
   [
    "Non précisé",
-   9
+   10
+  ],
+  [
+   "Provence-Alpes-Côte d'Azur",
+   8
   ],
   [
    "Auvergne-Rhône-Alpes",
    7
   ],
   [
-   "Provence-Alpes-Côte d'Azur",
-   7
-  ],
-  [
    "Occitanie",
-   6
-  ],
-  [
-   "Hauts-De-France",
    5
   ],
   [
@@ -73,15 +69,23 @@
    3
   ],
   [
-   "Bretagne",
-   2
-  ],
-  [
-   "Grand-Est",
-   1
+   "Hauts-De-France",
+   3
   ],
   [
    "Nouvelle-Aquitaine",
+   2
+  ],
+  [
+   "DOM-TOM",
+   1
+  ],
+  [
+   "Bretagne",
+   1
+  ],
+  [
+   "Grand-Est",
    1
   ]
  ],
@@ -99,19 +103,23 @@
    6
   ],
   [
+   "Yvelines",
+   5
+  ],
+  [
    "Bouches-du-Rhône",
-   6
+   5
   ],
   [
    "Val-de-Marne",
    4
   ],
   [
-   "Calvados",
+   "Seine-Saint-Denis",
    3
   ],
   [
-   "Yvelines",
+   "Calvados",
    3
   ],
   [
@@ -119,11 +127,7 @@
    3
   ],
   [
-   "Haute-Savoie",
-   2
-  ],
-  [
-   "Pas-de-Calais",
+   "Alpes-Maritimes",
    2
   ]
  ],
@@ -133,58 +137,52 @@
  "contrats": [
   [
    "Stage",
-   38
-  ],
-  [
-   "Alternance",
-   13
-  ],
-  [
-   "Non précisé",
-   12
+   42
   ],
   [
    "CDI",
-   10
+   11
+  ],
+  [
+   "Alternance",
+   11
   ],
   [
    "CDD / mission",
-   7
+   10
+  ],
+  [
+   "Non précisé",
+   9
   ]
  ],
  "salaires": {
   "Non précisé": {
-   "nb": 7,
+   "nb": 3,
    "min": 8035,
-   "mediane": 30200,
-   "max": 59400
+   "mediane": 30500,
+   "max": 37000
   },
   "CDI": {
    "nb": 1,
    "min": 37000,
    "mediane": 37000,
    "max": 37000
-  },
-  "Alternance": {
-   "nb": 1,
-   "min": 14454,
-   "mediane": 14454,
-   "max": 14454
   }
  },
- "nb_salaires_affiches": 10,
+ "nb_salaires_affiches": 5,
  "competences": {
   "Réseaux": [
    [
     "Instagram",
-    15
-   ],
-   [
-    "Facebook",
-    13
+    14
    ],
    [
     "TikTok",
+    12
+   ],
+   [
+    "Facebook",
     12
    ],
    [
@@ -193,10 +191,14 @@
    ],
    [
     "YouTube",
-    3
+    2
    ],
    [
     "X / Twitter",
+    1
+   ],
+   [
+    "Pinterest",
     1
    ],
    [
@@ -206,54 +208,54 @@
   ],
   "Outils": [
    [
-    "Excel",
-    1
+    "ChatGPT / IA générative",
+    2
    ],
    [
-    "ChatGPT / IA générative",
+    "Excel",
     1
    ]
   ],
   "Compétences": [
    [
     "Création de contenu",
-    37
+    36
+   ],
+   [
+    "Modération / animation",
+    26
    ],
    [
     "Stratégie social media",
     22
    ],
    [
-    "Modération / animation",
-    22
-   ],
-   [
     "Vidéo / Reels",
-    20
+    17
    ],
    [
     "Rédaction",
     13
    ],
    [
-    "Photo",
-    6
-   ],
-   [
-    "Événementiel",
+    "Veille",
     5
    ],
    [
-    "Veille",
-    3
+    "Reporting / KPI",
+    5
    ],
    [
-    "Reporting / KPI",
+    "Photo",
     3
    ],
    [
     "Newsletter / emailing",
-    2
+    3
+   ],
+   [
+    "Événementiel",
+    3
    ],
    [
     "Publicité (Ads)",
@@ -271,19 +273,27 @@
    6
   ],
   [
+   "E.Leclerc",
+   5
+  ],
+  [
    "Fonction Publique Territoriale",
-   4
+   3
+  ],
+  [
+   "Fonction publique Territoriale",
+   3
   ],
   [
    "ISCOD",
-   4
+   3
   ],
   [
-   "Ville d'Annecy",
+   "Thales",
    2
   ],
   [
-   "E.Leclerc",
+   "Ville d'Annecy",
    2
   ],
   [
@@ -291,35 +301,27 @@
    2
   ],
   [
-   "Fonction publique Territoriale",
-   2
-  ],
-  [
-   "Pennylane SAS",
+   "THALES",
    1
   ],
   [
-   "La Réserve Estérel",
+   "Tetranergy Business School Réunion",
    1
   ],
   [
-   "GEODIS",
+   "Ionis Education Group",
    1
   ],
   [
-   "Hiry",
+   "CRIT",
    1
   ],
   [
-   "ECG",
+   "Etam",
    1
   ],
   [
-   "CTX Lab",
-   1
-  ],
-  [
-   "Domaine Saint Clair",
+   "Groupe Partouche",
    1
   ]
  ]
