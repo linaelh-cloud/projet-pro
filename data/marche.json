@@ -1,60 +1,60 @@
 {
- "date": "2026-12-08",
- "heure_utc": "00:56",
+ "date": "2026-12-09",
+ "heure_utc": "01:04",
  "canal": "Adzuna (API officielle, agrégateur d'offres)",
  "requete": "title_only=\"community manager\" (mots dans le titre), pays = France, tri par date, 6 pages de 50 au plus ; puis titre vérifié (« community manag… » ou « CM »)",
- "total_annonce": 1527,
+ "total_annonce": 1346,
  "nb_analysees": 83,
  "variantes": [
   [
    "community manager",
-   1527
+   1346
   ],
   [
    "chargé de communication",
-   1230
+   1137
   ],
   [
    "chargé de communication digitale",
-   148
+   138
   ],
   [
    "content manager",
-   81
+   79
   ],
   [
    "social media manager",
-   75
+   70
   ],
   [
    "influence manager",
-   26
+   25
   ],
   [
    "brand content manager",
-   9
+   8
   ],
   [
    "responsable communication digitale",
-   9
+   7
   ]
  ],
  "regions": [
   [
    "Ile-de-France",
-   27
+   24
   ],
   [
    "Pays de la Loire",
-   15
+   13
   ],
   [
    "Non précisé",
-   10
+   11
   ],
   [
    "Provence-Alpes-Côte d'Azur",
-   8
+   9
   ],
   [
    "Auvergne-Rhône-Alpes",
@@ -62,10 +62,10 @@
   ],
   [
    "Occitanie",
-   5
+   6
   ],
   [
-   "Normandie",
+   "Nouvelle-Aquitaine",
    3
   ],
   [
@@ -73,12 +73,12 @@
    3
   ],
   [
-   "Nouvelle-Aquitaine",
-   2
+   "Normandie",
+   3
   ],
   [
    "DOM-TOM",
-   1
+   2
   ],
   [
    "Bretagne",
@@ -92,14 +92,14 @@
  "departements": [
   [
    "Loire-Atlantique",
-   13
+   11
   ],
   [
    "Paris",
    9
   ],
   [
-   "Hauts-de-Seine",
+   "Bouches-du-Rhône",
    6
   ],
   [
@@ -107,15 +107,15 @@
    5
   ],
   [
-   "Bouches-du-Rhône",
-   5
+   "Hauts-de-Seine",
+   4
   ],
   [
    "Val-de-Marne",
    4
   ],
   [
-   "Seine-Saint-Denis",
+   "Hautes-Pyrénées",
    3
   ],
   [
@@ -123,11 +123,11 @@
    3
   ],
   [
-   "Nord",
-   3
+   "La Réunion",
+   2
   ],
   [
-   "Alpes-Maritimes",
+   "Gironde",
    2
   ]
  ],
@@ -137,31 +137,37 @@
  "contrats": [
   [
    "Stage",
-   42
-  ],
-  [
-   "CDI",
-   11
+   44
   ],
   [
    "Alternance",
    11
   ],
   [
-   "CDD / mission",
+   "Non précisé",
    10
   ],
   [
-   "Non précisé",
+   "CDD / mission",
+   9
+  ],
+  [
+   "CDI",
    9
   ]
  ],
  "salaires": {
   "Non précisé": {
-   "nb": 3,
+   "nb": 4,
    "min": 8035,
-   "mediane": 30500,
-   "max": 37000
+   "mediane": 30200,
+   "max": 31500
+  },
+  "Alternance": {
+   "nb": 1,
+   "min": 15000,
+   "mediane": 15000,
+   "max": 15000
   },
   "CDI": {
    "nb": 1,
@@ -170,20 +176,20 @@
    "max": 37000
   }
  },
- "nb_salaires_affiches": 5,
+ "nb_salaires_affiches": 7,
  "competences": {
   "Réseaux": [
    [
     "Instagram",
-    14
+    15
    ],
    [
     "TikTok",
-    12
+    13
    ],
    [
     "Facebook",
-    12
+    13
    ],
    [
     "LinkedIn",
@@ -191,14 +197,10 @@
    ],
    [
     "YouTube",
-    2
+    3
    ],
    [
     "X / Twitter",
-    1
-   ],
-   [
-    "Pinterest",
     1
    ],
    [
@@ -219,42 +221,42 @@
   "Compétences": [
    [
     "Création de contenu",
-    36
+    37
    ],
    [
     "Modération / animation",
-    26
-   ],
-   [
-    "Stratégie social media",
-    22
+    23
    ],
    [
     "Vidéo / Reels",
-    17
+    20
+   ],
+   [
+    "Stratégie social media",
+    19
    ],
    [
     "Rédaction",
-    13
+    12
    ],
    [
-    "Veille",
-    5
+    "Photo",
+    7
+   ],
+   [
+    "Événementiel",
+    6
    ],
    [
     "Reporting / KPI",
     5
    ],
    [
-    "Photo",
-    3
+    "Veille",
+    4
    ],
    [
     "Newsletter / emailing",
-    3
-   ],
-   [
-    "Événementiel",
     3
    ],
    [
@@ -266,27 +268,27 @@
  "entreprises": [
   [
    "Stage",
-   32
+   34
   ],
   [
    "Nantes Metropole",
    6
   ],
   [
-   "E.Leclerc",
-   5
-  ],
-  [
-   "Fonction Publique Territoriale",
-   3
-  ],
-  [
    "Fonction publique Territoriale",
-   3
+   4
   ],
   [
    "ISCOD",
    3
+  ],
+  [
+   "Tetranergy Business School Réunion",
+   2
+  ],
+  [
+   "E.Leclerc",
+   2
   ],
   [
    "Thales",
@@ -297,19 +299,23 @@
    2
   ],
   [
+   "Fonction Publique Territoriale",
+   2
+  ],
+  [
    "Fnac Darty",
    2
   ],
   [
+   "OpenClassrooms",
+   1
+  ],
+  [
+   "Beaumarly",
+   1
+  ],
+  [
    "THALES",
-   1
-  ],
-  [
-   "Tetranergy Business School Réunion",
-   1
-  ],
-  [
-   "Ionis Education Group",
    1
   ],
   [
@@ -317,11 +323,7 @@
    1
   ],
   [
-   "Etam",
-   1
-  ],
-  [
-   "Groupe Partouche",
+   "Pennylane SAS",
    1
   ]
  ]
