@@ -1,59 +1,51 @@
 {
- "date": "2026-12-09",
- "heure_utc": "01:04",
+ "date": "2026-12-10",
+ "heure_utc": "01:20",
  "canal": "Adzuna (API officielle, agrégateur d'offres)",
  "requete": "title_only=\"community manager\" (mots dans le titre), pays = France, tri par date, 6 pages de 50 au plus ; puis titre vérifié (« community manag… » ou « CM »)",
- "total_annonce": 1346,
- "nb_analysees": 83,
+ "total_annonce": 1305,
+ "nb_analysees": 79,
  "variantes": [
   [
    "community manager",
-   1346
+   1305
   ],
   [
    "chargé de communication",
-   1137
+   1102
   ],
   [
    "chargé de communication digitale",
-   138
+   135
   ],
   [
    "content manager",
-   79
+   114
   ],
   [
    "social media manager",
-   70
+   80
   ],
   [
    "influence manager",
-   25
+   35
   ],
   [
    "brand content manager",
-   8
+   13
   ],
   [
    "responsable communication digitale",
-   7
+   11
   ]
  ],
  "regions": [
   [
    "Ile-de-France",
-   24
-  ],
-  [
-   "Pays de la Loire",
-   13
+   35
   ],
   [
    "Non précisé",
-   11
-  ],
-  [
-   "Provence-Alpes-Côte d'Azur",
    9
   ],
   [
@@ -61,11 +53,23 @@
    7
   ],
   [
-   "Occitanie",
+   "Provence-Alpes-Côte d'Azur",
    6
   ],
   [
+   "Pays de la Loire",
+   5
+  ],
+  [
    "Nouvelle-Aquitaine",
+   3
+  ],
+  [
+   "Occitanie",
+   3
+  ],
+  [
+   "Normandie",
    3
   ],
   [
@@ -73,8 +77,8 @@
    3
   ],
   [
-   "Normandie",
-   3
+   "Grand-Est",
+   2
   ],
   [
    "DOM-TOM",
@@ -83,52 +87,48 @@
   [
    "Bretagne",
    1
-  ],
-  [
-   "Grand-Est",
-   1
   ]
  ],
  "departements": [
   [
-   "Loire-Atlantique",
-   11
-  ],
-  [
    "Paris",
-   9
+   12
   ],
   [
-   "Bouches-du-Rhône",
+   "Hauts-de-Seine",
+   7
+  ],
+  [
+   "Seine-Saint-Denis",
    6
+  ],
+  [
+   "Val-de-Marne",
+   5
   ],
   [
    "Yvelines",
    5
   ],
   [
-   "Hauts-de-Seine",
+   "Loire-Atlantique",
    4
   ],
   [
-   "Val-de-Marne",
-   4
+   "Bouches-du-Rhône",
+   3
   ],
   [
-   "Hautes-Pyrénées",
+   "Gironde",
+   3
+  ],
+  [
+   "Rhône",
    3
   ],
   [
    "Calvados",
    3
-  ],
-  [
-   "La Réunion",
-   2
-  ],
-  [
-   "Gironde",
-   2
   ]
  ],
  "auvergne": 7,
@@ -141,28 +141,26 @@
   ],
   [
    "Alternance",
-   11
+   15
   ],
   [
    "Non précisé",
    10
   ],
   [
-   "CDD / mission",
-   9
+   "CDI",
+   5
   ],
   [
-   "CDI",
-   9
+   "CDD / mission",
+   4
+  ],
+  [
+   "Freelance",
+   1
   ]
  ],
  "salaires": {
-  "Non précisé": {
-   "nb": 4,
-   "min": 8035,
-   "mediane": 30200,
-   "max": 31500
-  },
   "Alternance": {
    "nb": 1,
    "min": 15000,
@@ -171,12 +169,18 @@
   },
   "CDI": {
    "nb": 1,
-   "min": 37000,
-   "mediane": 37000,
+   "min": 50000,
+   "mediane": 50000,
+   "max": 50000
+  },
+  "Non précisé": {
+   "nb": 3,
+   "min": 8035,
+   "mediane": 30500,
    "max": 37000
   }
  },
- "nb_salaires_affiches": 7,
+ "nb_salaires_affiches": 6,
  "competences": {
   "Réseaux": [
    [
@@ -189,7 +193,7 @@
    ],
    [
     "Facebook",
-    13
+    12
    ],
    [
     "LinkedIn",
@@ -197,7 +201,7 @@
    ],
    [
     "YouTube",
-    3
+    2
    ],
    [
     "X / Twitter",
@@ -221,42 +225,42 @@
   "Compétences": [
    [
     "Création de contenu",
-    37
+    30
    ],
    [
     "Modération / animation",
-    23
-   ],
-   [
-    "Vidéo / Reels",
-    20
-   ],
-   [
-    "Stratégie social media",
     19
    ],
    [
+    "Stratégie social media",
+    15
+   ],
+   [
+    "Vidéo / Reels",
+    14
+   ],
+   [
     "Rédaction",
-    12
-   ],
-   [
-    "Photo",
-    7
-   ],
-   [
-    "Événementiel",
     6
    ],
    [
     "Reporting / KPI",
+    6
+   ],
+   [
+    "Photo",
     5
    ],
    [
     "Veille",
-    4
+    5
    ],
    [
     "Newsletter / emailing",
+    3
+   ],
+   [
+    "Événementiel",
     3
    ],
    [
@@ -268,26 +272,22 @@
  "entreprises": [
   [
    "Stage",
-   34
-  ],
-  [
-   "Nantes Metropole",
-   6
-  ],
-  [
-   "Fonction publique Territoriale",
-   4
+   35
   ],
   [
    "ISCOD",
    3
   ],
   [
-   "Tetranergy Business School Réunion",
+   "E.Leclerc",
+   3
+  ],
+  [
+   "IEF2I Education",
    2
   ],
   [
-   "E.Leclerc",
+   "Tetranergy Business School Réunion",
    2
   ],
   [
@@ -299,31 +299,35 @@
    2
   ],
   [
-   "Fonction Publique Territoriale",
-   2
-  ],
-  [
    "Fnac Darty",
    2
   ],
   [
-   "OpenClassrooms",
+   "Intermarché",
    1
   ],
   [
-   "Beaumarly",
+   "Hello Watt",
    1
   ],
   [
-   "THALES",
+   "SLKSOLUTIONS",
    1
   ],
   [
-   "CRIT",
+   "iSCOD",
    1
   ],
   [
-   "Pennylane SAS",
+   "E.LECLERC",
+   1
+  ],
+  [
+   "DMG",
+   1
+  ],
+  [
+   "Groupe TF1",
    1
   ]
  ]
