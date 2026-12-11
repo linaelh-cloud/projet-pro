@@ -1,5 +1,29 @@
 [
   {
+    "id": "az-5998664790",
+    "titre": "Alternance Community manager (H/F) - Saint-André-lez-Lille (F/H) (Apprentissage/Alternance)",
+    "entreprise": "ISCOD",
+    "lieu": "Lille-Nord, Lille",
+    "type": "alternance",
+    "secteur": "Autre",
+    "description": "L'ISCOD, spécialiste de la formation en Digital Learning, recherche pour son entreprise partenaire, spécialisée dans la décoration intérieure, un.e Community manager (H/F), pour préparer l'une de nos formations diplômantes reconnues par l'Etat, de niveau 4 à niveau 7 (Bac, Bac2, Bachelor/Bac3 ou Mastère/Bac5).Choisissez l'alternance nouvelle génération avec l'ISCOD !",
+    "url": "https://www.adzuna.fr/details/5998664790?utm_medium=api&utm_source=526fa391",
+    "source": "Adzuna",
+    "date": "2026-12-11"
+  },
+  {
+    "id": "az-5998664787",
+    "titre": "Alternance Assistant.e Community Manager - Lyon (F/H) (Apprentissage/Alternance)",
+    "entreprise": "ISCOD",
+    "lieu": "Rhône, Auvergne-Rhône-Alpes",
+    "type": "alternance",
+    "secteur": "Autre",
+    "description": "L'ISCOD, spécialiste de la formation en Digital Learning, recherche pour son entreprise partenaire, spécialisée dans Coiffeur / prêt à porter, un.e Community Manager, pour préparer l'une de nos formations diplômantes reconnues par l'Etat, de niveau 4 à niveau 7 (Bac, Bac2, Bachelor/Bac3 ou Mastère/Bac5).Choisissez l'alternance nouvelle génération avec l'ISCOD !",
+    "url": "https://www.adzuna.fr/details/5998664787?utm_medium=api&utm_source=526fa391",
+    "source": "Adzuna",
+    "date": "2026-12-11"
+  },
+  {
     "id": "az-5996649448",
     "titre": "Alternance Community manager - Montreuil (F/H) (Apprentissage/Alternance)",
     "entreprise": "ISCOD",
@@ -2062,17 +2086,5 @@
     "url": "https://www.adzuna.fr/details/5966437430?utm_medium=api&utm_source=526fa391",
     "source": "Adzuna",
     "date": "2026-11-15"
-  },
-  {
-    "id": "web-efsalternanc",
-    "titre": "Alternance Community Manager (F/H)",
-    "entreprise": "Établissement français du sang",
-    "lieu": "Saint-Denis (93)",
-    "type": "alternance",
-    "secteur": "Santé & bien-être",
-    "description": "Community Manager en alternance au sein de l'EFS, poste sur site.",
-    "url": "https://www.growthtalent.org/emplois/social-media/etablissement-francais-du-sang/alternance-community-manager-f-h-etablissement-francais-du-sang.md",
-    "source": "Growth Talent",
-    "date": "2026-11-10"
   }
 ]
