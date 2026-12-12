@@ -1,38 +1,38 @@
 {
- "date": "2026-12-11",
- "heure_utc": "01:14",
+ "date": "2026-12-12",
+ "heure_utc": "01:13",
  "canal": "Adzuna (API officielle, agrégateur d'offres)",
  "requete": "title_only=\"community manager\" (mots dans le titre), pays = France, tri par date, 6 pages de 50 au plus ; puis titre vérifié (« community manag… » ou « CM »)",
- "total_annonce": 1320,
- "nb_analysees": 105,
+ "total_annonce": 1317,
+ "nb_analysees": 66,
  "variantes": [
   [
    "community manager",
-   1320
+   1317
   ],
   [
    "chargé de communication",
-   1244
+   1122
   ],
   [
    "chargé de communication digitale",
-   152
-  ],
-  [
-   "content manager",
-   85
+   136
   ],
   [
    "social media manager",
-   82
+   88
+  ],
+  [
+   "content manager",
+   83
   ],
   [
    "influence manager",
-   24
+   22
   ],
   [
    "brand content manager",
-   8
+   9
   ],
   [
    "responsable communication digitale",
@@ -42,39 +42,23 @@
  "regions": [
   [
    "Ile-de-France",
-   55
+   39
   ],
   [
    "Auvergne-Rhône-Alpes",
-   10
-  ],
-  [
-   "Non précisé",
-   9
-  ],
-  [
-   "Hauts-De-France",
-   7
-  ],
-  [
-   "Provence-Alpes-Côte d'Azur",
    6
   ],
   [
-   "Occitanie",
+   "Hauts-De-France",
+   5
+  ],
+  [
+   "Provence-Alpes-Côte d'Azur",
    4
   ],
   [
-   "Pays de la Loire",
+   "Non précisé",
    4
-  ],
-  [
-   "Normandie",
-   3
-  ],
-  [
-   "Grand-Est",
-   2
   ],
   [
    "DOM-TOM",
@@ -85,75 +69,83 @@
    2
   ],
   [
+   "Occitanie",
+   2
+  ],
+  [
    "Bretagne",
+   1
+  ],
+  [
+   "Grand-Est",
    1
   ]
  ],
  "departements": [
   [
    "Paris",
-   17
+   12
   ],
   [
    "Hauts-de-Seine",
-   16
+   10
   ],
   [
    "Seine-Saint-Denis",
-   9
-  ],
-  [
-   "Val-de-Marne",
    8
   ],
   [
-   "Rhône",
-   7
-  ],
-  [
-   "Nord",
+   "Val-de-Marne",
    6
   ],
   [
-   "Yvelines",
+   "Rhône",
    5
   ],
   [
-   "Bouches-du-Rhône",
-   3
+   "Nord",
+   4
   ],
   [
-   "Loire-Atlantique",
-   3
+   "Alpes-Maritimes",
+   2
   ],
   [
-   "Calvados",
-   3
+   "La Réunion",
+   2
+  ],
+  [
+   "Gironde",
+   2
+  ],
+  [
+   "Yvelines",
+   2
   ]
  ],
- "auvergne": 10,
+ "auvergne": 6,
  "puy_de_dome": 0,
  "teletravail": 0,
  "contrats": [
   [
    "Stage",
-   55
+   25
   ],
   [
    "Alternance",
-   26
-  ],
-  [
-   "CDD / mission",
-   8
-  ],
-  [
-   "CDI",
-   7
+   18
   ],
   [
    "Non précisé",
+   8
+  ],
+  [
+   "CDD / mission",
    7
+  ],
+  [
+   "CDI",
+   6
   ],
   [
    "Freelance",
@@ -161,6 +153,12 @@
   ]
  ],
  "salaires": {
+  "Non précisé": {
+   "nb": 4,
+   "min": 8035,
+   "mediane": 30500,
+   "max": 30500
+  },
   "Alternance": {
    "nb": 2,
    "min": 10000,
@@ -172,109 +170,89 @@
    "min": 35000,
    "mediane": 50000,
    "max": 50000
-  },
-  "Stage": {
-   "nb": 2,
-   "min": 8184,
-   "mediane": 16974,
-   "max": 16974
-  },
-  "Non précisé": {
-   "nb": 1,
-   "min": 30500,
-   "mediane": 30500,
-   "max": 30500
   }
  },
- "nb_salaires_affiches": 9,
+ "nb_salaires_affiches": 10,
  "competences": {
   "Réseaux": [
    [
     "Instagram",
-    23
+    11
    ],
    [
     "TikTok",
-    20
+    11
    ],
    [
     "Facebook",
-    15
-   ],
-   [
-    "LinkedIn",
-    9
+    3
    ],
    [
     "YouTube",
-    5
+    3
    ],
    [
-    "X / Twitter",
-    1
-   ],
-   [
-    "Snapchat",
-    1
+    "LinkedIn",
+    2
    ]
   ],
   "Outils": [
    [
+    "Canva",
+    1
+   ],
+   [
     "Excel",
-    3
+    1
    ],
    [
     "ChatGPT / IA générative",
-    2
-   ],
-   [
-    "Canva",
     1
    ]
   ],
   "Compétences": [
    [
     "Création de contenu",
-    39
-   ],
-   [
-    "Modération / animation",
-    24
+    18
    ],
    [
     "Vidéo / Reels",
-    23
+    13
+   ],
+   [
+    "Modération / animation",
+    11
    ],
    [
     "Stratégie social media",
-    15
-   ],
-   [
-    "Rédaction",
-    9
-   ],
-   [
-    "Veille",
-    7
-   ],
-   [
-    "Photo",
-    6
-   ],
-   [
-    "Reporting / KPI",
     5
    ],
    [
-    "Newsletter / emailing",
+    "Photo",
     3
+   ],
+   [
+    "Veille",
+    2
+   ],
+   [
+    "Reporting / KPI",
+    2
    ],
    [
     "Événementiel",
-    3
+    2
+   ],
+   [
+    "Rédaction",
+    1
    ],
    [
     "Publicité (Ads)",
+    1
+   ],
+   [
+    "Newsletter / emailing",
     1
    ]
   ]
@@ -282,11 +260,11 @@
  "entreprises": [
   [
    "Stage",
-   36
+   9
   ],
   [
    "ISCOD",
-   9
+   8
   ],
   [
    "Hello Watt",
@@ -297,15 +275,11 @@
    4
   ],
   [
-   "Fonction publique Territoriale",
-   4
-  ],
-  [
    "IEF2I Education",
    3
   ],
   [
-   "iGO Solutions",
+   "Collective.work",
    2
   ],
   [
@@ -313,16 +287,24 @@
    2
   ],
   [
+   "THALES",
+   2
+  ],
+  [
    "E.Leclerc",
    2
   ],
   [
-   "Thales",
+   "Fonction publique Territoriale",
    2
   ],
   [
-   "Nantes Metropole",
-   2
+   "SERVICE AUTOSMART FRANCE SARL",
+   1
+  ],
+  [
+   "Glaces Moustache",
+   1
   ],
   [
    "Moulinot Compost & Biogaz",
@@ -334,10 +316,6 @@
   ],
   [
    "Groupe Hachette Livre",
-   1
-  ],
-  [
-   "Collective.work",
    1
   ]
  ]
