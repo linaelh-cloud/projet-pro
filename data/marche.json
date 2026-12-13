@@ -1,60 +1,56 @@
 {
- "date": "2026-12-12",
- "heure_utc": "01:13",
+ "date": "2026-12-13",
+ "heure_utc": "01:24",
  "canal": "Adzuna (API officielle, agrégateur d'offres)",
  "requete": "title_only=\"community manager\" (mots dans le titre), pays = France, tri par date, 6 pages de 50 au plus ; puis titre vérifié (« community manag… » ou « CM »)",
- "total_annonce": 1317,
- "nb_analysees": 66,
+ "total_annonce": 1374,
+ "nb_analysees": 71,
  "variantes": [
   [
    "community manager",
-   1317
+   1374
   ],
   [
    "chargé de communication",
-   1122
+   1246
   ],
   [
    "chargé de communication digitale",
-   136
-  ],
-  [
-   "social media manager",
-   88
+   147
   ],
   [
    "content manager",
-   83
+   129
+  ],
+  [
+   "social media manager",
+   105
   ],
   [
    "influence manager",
-   22
+   35
   ],
   [
    "brand content manager",
-   9
+   14
   ],
   [
    "responsable communication digitale",
-   7
+   11
   ]
  ],
  "regions": [
   [
    "Ile-de-France",
-   39
+   41
   ],
   [
    "Auvergne-Rhône-Alpes",
-   6
+   7
   ],
   [
    "Hauts-De-France",
-   5
-  ],
-  [
-   "Provence-Alpes-Côte d'Azur",
-   4
+   6
   ],
   [
    "Non précisé",
@@ -62,14 +58,18 @@
   ],
   [
    "DOM-TOM",
+   3
+  ],
+  [
+   "Provence-Alpes-Côte d'Azur",
+   3
+  ],
+  [
+   "Occitanie",
    2
   ],
   [
    "Nouvelle-Aquitaine",
-   2
-  ],
-  [
-   "Occitanie",
    2
   ],
   [
@@ -79,20 +79,28 @@
   [
    "Grand-Est",
    1
+  ],
+  [
+   "Pays de la Loire",
+   1
   ]
  ],
  "departements": [
   [
-   "Paris",
+   "Hauts-de-Seine",
    12
   ],
   [
-   "Hauts-de-Seine",
-   10
+   "Paris",
+   11
   ],
   [
    "Seine-Saint-Denis",
    8
+  ],
+  [
+   "Nord",
+   6
   ],
   [
    "Val-de-Marne",
@@ -100,18 +108,14 @@
   ],
   [
    "Rhône",
-   5
-  ],
-  [
-   "Nord",
-   4
-  ],
-  [
-   "Alpes-Maritimes",
-   2
+   6
   ],
   [
    "La Réunion",
+   3
+  ],
+  [
+   "Val-d'Oise",
    2
   ],
   [
@@ -123,29 +127,29 @@
    2
   ]
  ],
- "auvergne": 6,
+ "auvergne": 7,
  "puy_de_dome": 0,
  "teletravail": 0,
  "contrats": [
   [
    "Stage",
-   25
+   30
   ],
   [
    "Alternance",
-   18
-  ],
-  [
-   "Non précisé",
-   8
+   20
   ],
   [
    "CDD / mission",
-   7
+   8
+  ],
+  [
+   "Non précisé",
+   6
   ],
   [
    "CDI",
-   6
+   5
   ],
   [
    "Freelance",
@@ -153,12 +157,6 @@
   ]
  ],
  "salaires": {
-  "Non précisé": {
-   "nb": 4,
-   "min": 8035,
-   "mediane": 30500,
-   "max": 30500
-  },
   "Alternance": {
    "nb": 2,
    "min": 10000,
@@ -170,39 +168,51 @@
    "min": 35000,
    "mediane": 50000,
    "max": 50000
+  },
+  "Stage": {
+   "nb": 3,
+   "min": 6428,
+   "mediane": 8184,
+   "max": 16974
+  },
+  "Non précisé": {
+   "nb": 3,
+   "min": 8035,
+   "mediane": 25200,
+   "max": 30500
   }
  },
- "nb_salaires_affiches": 10,
+ "nb_salaires_affiches": 12,
  "competences": {
   "Réseaux": [
    [
     "Instagram",
-    11
+    12
    ],
    [
     "TikTok",
-    11
+    12
    ],
    [
     "Facebook",
+    4
+   ],
+   [
+    "LinkedIn",
     3
    ],
    [
     "YouTube",
     3
-   ],
-   [
-    "LinkedIn",
-    2
    ]
   ],
   "Outils": [
    [
-    "Canva",
-    1
+    "Excel",
+    2
    ],
    [
-    "Excel",
+    "Canva",
     1
    ],
    [
@@ -213,39 +223,39 @@
   "Compétences": [
    [
     "Création de contenu",
-    18
-   ],
-   [
-    "Vidéo / Reels",
-    13
+    20
    ],
    [
     "Modération / animation",
-    11
+    15
+   ],
+   [
+    "Vidéo / Reels",
+    14
    ],
    [
     "Stratégie social media",
+    8
+   ],
+   [
+    "Veille",
     5
    ],
    [
     "Photo",
-    3
-   ],
-   [
-    "Veille",
-    2
+    4
    ],
    [
     "Reporting / KPI",
-    2
+    4
+   ],
+   [
+    "Rédaction",
+    3
    ],
    [
     "Événementiel",
     2
-   ],
-   [
-    "Rédaction",
-    1
    ],
    [
     "Publicité (Ads)",
@@ -275,47 +285,47 @@
    4
   ],
   [
+   "Tetranergy Business School Réunion",
+   3
+  ],
+  [
+   "E.Leclerc",
+   3
+  ],
+  [
    "IEF2I Education",
    3
+  ],
+  [
+   "Fonction Publique Territoriale",
+   2
+  ],
+  [
+   "Canal Plus",
+   2
+  ],
+  [
+   "Ville d'Annecy",
+   2
   ],
   [
    "Collective.work",
    2
   ],
   [
-   "Tetranergy Business School Réunion",
-   2
+   "IFAG Paris",
+   1
   ],
   [
-   "THALES",
-   2
+   "Service Automsart France SARL",
+   1
   ],
   [
-   "E.Leclerc",
-   2
-  ],
-  [
-   "Fonction publique Territoriale",
-   2
+   "Testgeodis2",
+   1
   ],
   [
    "SERVICE AUTOSMART FRANCE SARL",
-   1
-  ],
-  [
-   "Glaces Moustache",
-   1
-  ],
-  [
-   "Moulinot Compost & Biogaz",
-   1
-  ],
-  [
-   "ECOLE EUROPEENNE DES METIERS DE L'INTERNET",
-   1
-  ],
-  [
-   "Groupe Hachette Livre",
    1
   ]
  ]
