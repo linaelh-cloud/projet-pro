@@ -1,56 +1,56 @@
 {
- "date": "2026-12-13",
- "heure_utc": "01:24",
+ "date": "2026-12-14",
+ "heure_utc": "01:17",
  "canal": "Adzuna (API officielle, agrégateur d'offres)",
  "requete": "title_only=\"community manager\" (mots dans le titre), pays = France, tri par date, 6 pages de 50 au plus ; puis titre vérifié (« community manag… » ou « CM »)",
- "total_annonce": 1374,
- "nb_analysees": 71,
+ "total_annonce": 1443,
+ "nb_analysees": 69,
  "variantes": [
   [
    "community manager",
-   1374
+   1443
   ],
   [
    "chargé de communication",
-   1246
+   1251
   ],
   [
    "chargé de communication digitale",
-   147
+   145
   ],
   [
    "content manager",
-   129
+   127
   ],
   [
    "social media manager",
-   105
+   100
   ],
   [
    "influence manager",
-   35
+   34
   ],
   [
    "brand content manager",
-   14
+   15
   ],
   [
    "responsable communication digitale",
-   11
+   13
   ]
  ],
  "regions": [
   [
    "Ile-de-France",
-   41
+   43
   ],
   [
    "Auvergne-Rhône-Alpes",
-   7
+   6
   ],
   [
    "Hauts-De-France",
-   6
+   5
   ],
   [
    "Non précisé",
@@ -62,7 +62,7 @@
   ],
   [
    "Provence-Alpes-Côte d'Azur",
-   3
+   2
   ],
   [
    "Occitanie",
@@ -79,36 +79,32 @@
   [
    "Grand-Est",
    1
-  ],
-  [
-   "Pays de la Loire",
-   1
   ]
  ],
  "departements": [
   [
-   "Hauts-de-Seine",
-   12
+   "Paris",
+   13
   ],
   [
-   "Paris",
-   11
+   "Hauts-de-Seine",
+   12
   ],
   [
    "Seine-Saint-Denis",
    8
   ],
   [
-   "Nord",
-   6
-  ],
-  [
    "Val-de-Marne",
    6
   ],
   [
+   "Nord",
+   5
+  ],
+  [
    "Rhône",
-   6
+   5
   ],
   [
    "La Réunion",
@@ -127,29 +123,29 @@
    2
   ]
  ],
- "auvergne": 7,
+ "auvergne": 6,
  "puy_de_dome": 0,
  "teletravail": 0,
  "contrats": [
   [
    "Stage",
-   30
+   28
   ],
   [
    "Alternance",
-   20
+   21
   ],
   [
    "CDD / mission",
-   8
+   7
   ],
   [
    "Non précisé",
-   6
+   7
   ],
   [
    "CDI",
-   5
+   4
   ],
   [
    "Freelance",
@@ -157,48 +153,48 @@
   ]
  ],
  "salaires": {
-  "Alternance": {
-   "nb": 2,
-   "min": 10000,
-   "mediane": 15000,
-   "max": 15000
-  },
-  "CDI": {
-   "nb": 2,
-   "min": 35000,
-   "mediane": 50000,
-   "max": 50000
-  },
   "Stage": {
    "nb": 3,
    "min": 6428,
    "mediane": 8184,
    "max": 16974
   },
-  "Non précisé": {
+  "Alternance": {
    "nb": 3,
+   "min": 10000,
+   "mediane": 12000,
+   "max": 15000
+  },
+  "Non précisé": {
+   "nb": 4,
    "min": 8035,
    "mediane": 25200,
    "max": 30500
+  },
+  "CDI": {
+   "nb": 2,
+   "min": 35000,
+   "mediane": 50000,
+   "max": 50000
   }
  },
- "nb_salaires_affiches": 12,
+ "nb_salaires_affiches": 14,
  "competences": {
   "Réseaux": [
-   [
-    "Instagram",
-    12
-   ],
    [
     "TikTok",
     12
    ],
    [
-    "Facebook",
-    4
+    "Instagram",
+    11
    ],
    [
     "LinkedIn",
+    3
+   ],
+   [
+    "Facebook",
     3
    ],
    [
@@ -209,7 +205,7 @@
   "Outils": [
    [
     "Excel",
-    2
+    3
    ],
    [
     "Canva",
@@ -223,34 +219,34 @@
   "Compétences": [
    [
     "Création de contenu",
-    20
-   ],
-   [
-    "Modération / animation",
-    15
+    18
    ],
    [
     "Vidéo / Reels",
-    14
+    13
+   ],
+   [
+    "Modération / animation",
+    13
    ],
    [
     "Stratégie social media",
-    8
+    6
    ],
    [
     "Veille",
-    5
-   ],
-   [
-    "Photo",
-    4
-   ],
-   [
-    "Reporting / KPI",
     4
    ],
    [
     "Rédaction",
+    3
+   ],
+   [
+    "Photo",
+    3
+   ],
+   [
+    "Reporting / KPI",
     3
    ],
    [
@@ -270,7 +266,7 @@
  "entreprises": [
   [
    "Stage",
-   9
+   8
   ],
   [
    "ISCOD",
@@ -289,10 +285,6 @@
    3
   ],
   [
-   "E.Leclerc",
-   3
-  ],
-  [
    "IEF2I Education",
    3
   ],
@@ -301,11 +293,11 @@
    2
   ],
   [
-   "Canal Plus",
+   "Brique House Brewery",
    2
   ],
   [
-   "Ville d'Annecy",
+   "Canal Plus",
    2
   ],
   [
@@ -313,7 +305,15 @@
    2
   ],
   [
-   "IFAG Paris",
+   "E.Leclerc",
+   2
+  ],
+  [
+   "Thales",
+   2
+  ],
+  [
+   "Butler Collection",
    1
   ],
   [
@@ -321,11 +321,7 @@
    1
   ],
   [
-   "Testgeodis2",
-   1
-  ],
-  [
-   "SERVICE AUTOSMART FRANCE SARL",
+   "IFAG Paris",
    1
   ]
  ]
