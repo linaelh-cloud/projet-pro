@@ -1,55 +1,51 @@
 {
- "date": "2026-12-14",
- "heure_utc": "01:17",
+ "date": "2026-12-15",
+ "heure_utc": "01:18",
  "canal": "Adzuna (API officielle, agrégateur d'offres)",
  "requete": "title_only=\"community manager\" (mots dans le titre), pays = France, tri par date, 6 pages de 50 au plus ; puis titre vérifié (« community manag… » ou « CM »)",
- "total_annonce": 1443,
- "nb_analysees": 69,
+ "total_annonce": 1573,
+ "nb_analysees": 59,
  "variantes": [
   [
    "community manager",
-   1443
+   1573
   ],
   [
    "chargé de communication",
-   1251
+   1230
   ],
   [
    "chargé de communication digitale",
-   145
+   133
   ],
   [
    "content manager",
-   127
+   78
   ],
   [
    "social media manager",
-   100
+   67
   ],
   [
    "influence manager",
-   34
+   17
   ],
   [
    "brand content manager",
-   15
+   10
   ],
   [
    "responsable communication digitale",
-   13
+   6
   ]
  ],
  "regions": [
   [
    "Ile-de-France",
-   43
+   34
   ],
   [
    "Auvergne-Rhône-Alpes",
-   6
-  ],
-  [
-   "Hauts-De-France",
    5
   ],
   [
@@ -57,49 +53,49 @@
    4
   ],
   [
-   "DOM-TOM",
-   3
+   "Hauts-De-France",
+   4
   ],
   [
    "Provence-Alpes-Côte d'Azur",
-   2
+   3
   ],
   [
    "Occitanie",
    2
   ],
   [
-   "Nouvelle-Aquitaine",
+   "Grand-Est",
    2
+  ],
+  [
+   "DOM-TOM",
+   2
+  ],
+  [
+   "Normandie",
+   1
   ],
   [
    "Bretagne",
    1
   ],
   [
-   "Grand-Est",
+   "Nouvelle-Aquitaine",
    1
   ]
  ],
  "departements": [
   [
-   "Paris",
-   13
+   "Hauts-de-Seine",
+   11
   ],
   [
-   "Hauts-de-Seine",
-   12
+   "Paris",
+   11
   ],
   [
    "Seine-Saint-Denis",
-   8
-  ],
-  [
-   "Val-de-Marne",
-   6
-  ],
-  [
-   "Nord",
    5
   ],
   [
@@ -107,45 +103,53 @@
    5
   ],
   [
+   "Val-de-Marne",
+   5
+  ],
+  [
+   "Nord",
+   4
+  ],
+  [
+   "Alpes-Maritimes",
+   2
+  ],
+  [
    "La Réunion",
-   3
+   2
   ],
   [
    "Val-d'Oise",
    2
   ],
   [
-   "Gironde",
-   2
-  ],
-  [
-   "Yvelines",
-   2
+   "Hérault",
+   1
   ]
  ],
- "auvergne": 6,
+ "auvergne": 5,
  "puy_de_dome": 0,
  "teletravail": 0,
  "contrats": [
   [
    "Stage",
-   28
+   23
   ],
   [
    "Alternance",
-   21
-  ],
-  [
-   "CDD / mission",
-   7
+   17
   ],
   [
    "Non précisé",
    7
   ],
   [
+   "CDD / mission",
+   5
+  ],
+  [
    "CDI",
-   4
+   5
   ],
   [
    "Freelance",
@@ -153,41 +157,41 @@
   ]
  ],
  "salaires": {
+  "Alternance": {
+   "nb": 2,
+   "min": 10000,
+   "mediane": 12000,
+   "max": 12000
+  },
   "Stage": {
    "nb": 3,
    "min": 6428,
    "mediane": 8184,
    "max": 16974
   },
-  "Alternance": {
-   "nb": 3,
-   "min": 10000,
-   "mediane": 12000,
-   "max": 15000
-  },
-  "Non précisé": {
-   "nb": 4,
-   "min": 8035,
-   "mediane": 25200,
-   "max": 30500
-  },
   "CDI": {
    "nb": 2,
    "min": 35000,
    "mediane": 50000,
    "max": 50000
+  },
+  "Non précisé": {
+   "nb": 3,
+   "min": 24000,
+   "mediane": 25200,
+   "max": 30500
   }
  },
- "nb_salaires_affiches": 14,
+ "nb_salaires_affiches": 12,
  "competences": {
   "Réseaux": [
    [
     "TikTok",
-    12
+    8
    ],
    [
     "Instagram",
-    11
+    6
    ],
    [
     "LinkedIn",
@@ -210,24 +214,20 @@
    [
     "Canva",
     1
-   ],
-   [
-    "ChatGPT / IA générative",
-    1
    ]
   ],
   "Compétences": [
    [
     "Création de contenu",
-    18
-   ],
-   [
-    "Vidéo / Reels",
-    13
+    17
    ],
    [
     "Modération / animation",
-    13
+    14
+   ],
+   [
+    "Vidéo / Reels",
+    7
    ],
    [
     "Stratégie social media",
@@ -235,11 +235,11 @@
    ],
    [
     "Veille",
-    4
+    5
    ],
    [
     "Rédaction",
-    3
+    4
    ],
    [
     "Photo",
@@ -250,15 +250,15 @@
     3
    ],
    [
-    "Événementiel",
+    "Publicité (Ads)",
     2
    ],
    [
-    "Publicité (Ads)",
+    "Newsletter / emailing",
     1
    ],
    [
-    "Newsletter / emailing",
+    "Événementiel",
     1
    ]
   ]
@@ -270,18 +270,14 @@
   ],
   [
    "ISCOD",
-   8
-  ],
-  [
-   "Hello Watt",
-   7
+   5
   ],
   [
    "iSCOD",
    4
   ],
   [
-   "Tetranergy Business School Réunion",
+   "E.Leclerc",
    3
   ],
   [
@@ -289,7 +285,7 @@
    3
   ],
   [
-   "Fonction Publique Territoriale",
+   "Tetranergy Business School Réunion",
    2
   ],
   [
@@ -305,23 +301,27 @@
    2
   ],
   [
-   "E.Leclerc",
-   2
-  ],
-  [
-   "Thales",
-   2
-  ],
-  [
-   "Butler Collection",
+   "Fonction publique Territoriale",
    1
   ],
   [
-   "Service Automsart France SARL",
+   "THALES",
    1
   ],
   [
-   "IFAG Paris",
+   "Hiry",
+   1
+  ],
+  [
+   "mylight150",
+   1
+  ],
+  [
+   "Groupement Mousquetaires",
+   1
+  ],
+  [
+   "Fonction Publique Territoriale",
    1
   ]
  ]
