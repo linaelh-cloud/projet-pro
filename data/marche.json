@@ -1,38 +1,38 @@
 {
- "date": "2026-12-18",
- "heure_utc": "00:12",
+ "date": "2026-12-19",
+ "heure_utc": "03:57",
  "canal": "Adzuna (API officielle, agrégateur d'offres)",
  "requete": "title_only=\"community manager\" (mots dans le titre), pays = France, tri par date, 6 pages de 50 au plus ; puis titre vérifié (« community manag… » ou « CM »)",
- "total_annonce": 1336,
- "nb_analysees": 93,
+ "total_annonce": 1550,
+ "nb_analysees": 103,
  "variantes": [
   [
    "community manager",
-   1336
+   1550
   ],
   [
    "chargé de communication",
-   1188
+   1339
   ],
   [
    "chargé de communication digitale",
-   149
+   167
   ],
   [
    "social media manager",
-   97
+   134
   ],
   [
    "content manager",
-   86
+   127
   ],
   [
    "influence manager",
-   16
+   45
   ],
   [
    "brand content manager",
-   9
+   14
   ],
   [
    "responsable communication digitale",
@@ -42,57 +42,57 @@
  "regions": [
   [
    "Ile-de-France",
-   40
+   43
   ],
   [
    "Occitanie",
-   13
-  ],
-  [
-   "Pays de la Loire",
-   7
+   15
   ],
   [
    "Non précisé",
-   7
-  ],
-  [
-   "Provence-Alpes-Côte d'Azur",
-   7
+   11
   ],
   [
    "Hauts-De-France",
    7
   ],
   [
-   "Auvergne-Rhône-Alpes",
-   5
+   "Pays de la Loire",
+   7
+  ],
+  [
+   "Provence-Alpes-Côte d'Azur",
+   6
   ],
   [
    "Nouvelle-Aquitaine",
-   3
+   5
+  ],
+  [
+   "Auvergne-Rhône-Alpes",
+   4
+  ],
+  [
+   "Bretagne",
+   2
   ],
   [
    "Grand-Est",
    2
   ],
   [
-   "Bretagne",
-   1
-  ],
-  [
-   "DOM-TOM",
+   "Normandie",
    1
   ]
  ],
  "departements": [
   [
    "Paris",
-   23
+   26
   ],
   [
    "Hauts-de-Seine",
-   10
+   11
   ],
   [
    "Loire-Atlantique",
@@ -100,10 +100,14 @@
   ],
   [
    "Hérault",
-   5
+   6
   ],
   [
    "Rhône",
+   4
+  ],
+  [
+   "Val-de-Marne",
    4
   ],
   [
@@ -111,65 +115,55 @@
    4
   ],
   [
-   "Seine-Saint-Denis",
+   "Hautes-Pyrénées",
+   3
+  ],
+  [
+   "Gironde",
    3
   ],
   [
    "Alpes-Maritimes",
    3
-  ],
-  [
-   "Val-de-Marne",
-   3
-  ],
-  [
-   "Bouches-du-Rhône",
-   3
   ]
  ],
- "auvergne": 5,
+ "auvergne": 4,
  "puy_de_dome": 0,
  "teletravail": 1,
  "contrats": [
   [
    "Alternance",
-   33
+   30
   ],
   [
    "CDI",
    26
   ],
   [
-   "CDD / mission",
-   14
+   "Stage",
+   23
   ],
   [
-   "Stage",
-   14
+   "CDD / mission",
+   15
   ],
   [
    "Non précisé",
-   6
+   9
   ]
  ],
  "salaires": {
   "CDD / mission": {
-   "nb": 10,
+   "nb": 11,
    "min": 26500,
    "mediane": 33000,
    "max": 57000
   },
-  "Alternance": {
-   "nb": 2,
-   "min": 10000,
-   "mediane": 12000,
-   "max": 12000
-  },
-  "CDI": {
-   "nb": 22,
-   "min": 28200,
-   "mediane": 37000,
-   "max": 110000
+  "Non précisé": {
+   "nb": 9,
+   "min": 31000,
+   "mediane": 43000,
+   "max": 53000
   },
   "Stage": {
    "nb": 6,
@@ -177,19 +171,25 @@
    "mediane": 32000,
    "max": 36000
   },
-  "Non précisé": {
-   "nb": 1,
-   "min": 32000,
-   "mediane": 32000,
-   "max": 32000
+  "Alternance": {
+   "nb": 3,
+   "min": 10000,
+   "mediane": 15000,
+   "max": 50000
+  },
+  "CDI": {
+   "nb": 22,
+   "min": 28200,
+   "mediane": 37000,
+   "max": 110000
   }
  },
- "nb_salaires_affiches": 41,
+ "nb_salaires_affiches": 51,
  "competences": {
   "Réseaux": [
    [
     "Instagram",
-    8
+    9
    ],
    [
     "TikTok",
@@ -197,11 +197,11 @@
    ],
    [
     "Facebook",
-    5
+    6
    ],
    [
     "LinkedIn",
-    3
+    4
    ],
    [
     "YouTube",
@@ -215,10 +215,6 @@
   "Outils": [
    [
     "Excel",
-    3
-   ],
-   [
-    "ChatGPT / IA générative",
     2
    ],
    [
@@ -228,16 +224,20 @@
    [
     "CapCut",
     1
+   ],
+   [
+    "ChatGPT / IA générative",
+    1
    ]
   ],
   "Compétences": [
    [
     "Création de contenu",
-    23
+    22
    ],
    [
     "Stratégie social media",
-    19
+    18
    ],
    [
     "Modération / animation",
@@ -245,26 +245,26 @@
    ],
    [
     "Vidéo / Reels",
-    10
+    9
+   ],
+   [
+    "Événementiel",
+    6
+   ],
+   [
+    "Photo",
+    4
    ],
    [
     "Publicité (Ads)",
     4
    ],
    [
-    "Veille",
-    4
-   ],
-   [
-    "Événementiel",
-    4
-   ],
-   [
-    "Photo",
+    "Influence",
     3
    ],
    [
-    "Reporting / KPI",
+    "Veille",
     3
    ],
    [
@@ -272,12 +272,12 @@
     2
    ],
    [
-    "Newsletter / emailing",
+    "Reporting / KPI",
     2
    ],
    [
-    "Influence",
-    1
+    "Newsletter / emailing",
+    2
    ],
    [
     "Anglais",
@@ -288,7 +288,11 @@
  "entreprises": [
   [
    "ISCOD",
-   24
+   22
+  ],
+  [
+   "ECG",
+   8
   ],
   [
    "CONSEIL REGIONAL PAYS DE LA LOIRE",
@@ -307,7 +311,7 @@
    3
   ],
   [
-   "Butler Collection",
+   "Fonction publique Territoriale",
    2
   ],
   [
@@ -315,23 +319,23 @@
    2
   ],
   [
-   "Arkema",
-   2
-  ],
-  [
-   "E.Leclerc",
-   2
-  ],
-  [
-   "Fonction publique Territoriale",
-   2
-  ],
-  [
-   "Crit",
+   "Maison Berger",
    1
   ],
   [
-   "MBway Annecy",
+   "CRIT TARBES",
+   1
+  ],
+  [
+   "EMOVA GROUP",
+   1
+  ],
+  [
+   "OpenClassrooms",
+   1
+  ],
+  [
+   "Crit",
    1
   ],
   [
@@ -340,10 +344,6 @@
   ],
   [
    "Arkema SA",
-   1
-  ],
-  [
-   "Mecanojob",
    1
   ]
  ]
