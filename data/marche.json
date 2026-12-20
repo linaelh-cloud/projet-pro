@@ -1,18 +1,18 @@
 {
- "date": "2026-12-19",
- "heure_utc": "03:57",
+ "date": "2026-12-20",
+ "heure_utc": "03:46",
  "canal": "Adzuna (API officielle, agrégateur d'offres)",
  "requete": "title_only=\"community manager\" (mots dans le titre), pays = France, tri par date, 6 pages de 50 au plus ; puis titre vérifié (« community manag… » ou « CM »)",
- "total_annonce": 1550,
- "nb_analysees": 103,
+ "total_annonce": 1517,
+ "nb_analysees": 74,
  "variantes": [
   [
    "community manager",
-   1550
+   1517
   ],
   [
    "chargé de communication",
-   1339
+   1268
   ],
   [
    "chargé de communication digitale",
@@ -20,91 +20,91 @@
   ],
   [
    "social media manager",
-   134
+   98
   ],
   [
    "content manager",
-   127
+   82
   ],
   [
    "influence manager",
-   45
-  ],
-  [
-   "brand content manager",
-   14
+   23
   ],
   [
    "responsable communication digitale",
    9
+  ],
+  [
+   "brand content manager",
+   8
   ]
  ],
  "regions": [
   [
    "Ile-de-France",
-   43
+   28
   ],
   [
    "Occitanie",
-   15
-  ],
-  [
-   "Non précisé",
-   11
+   13
   ],
   [
    "Hauts-De-France",
    7
   ],
   [
-   "Pays de la Loire",
-   7
-  ],
-  [
-   "Provence-Alpes-Côte d'Azur",
-   6
-  ],
-  [
-   "Nouvelle-Aquitaine",
+   "Auvergne-Rhône-Alpes",
    5
   ],
   [
-   "Auvergne-Rhône-Alpes",
+   "Pays de la Loire",
+   5
+  ],
+  [
+   "Nouvelle-Aquitaine",
    4
   ],
   [
-   "Bretagne",
-   2
+   "Non précisé",
+   4
   ],
   [
-   "Grand-Est",
-   2
+   "Provence-Alpes-Côte d'Azur",
+   4
   ],
   [
    "Normandie",
+   2
+  ],
+  [
+   "Bretagne",
+   1
+  ],
+  [
+   "Grand-Est",
    1
   ]
  ],
  "departements": [
   [
    "Paris",
-   26
-  ],
-  [
-   "Hauts-de-Seine",
    11
   ],
   [
-   "Loire-Atlantique",
-   7
-  ],
-  [
-   "Hérault",
-   6
+   "Hauts-de-Seine",
+   10
   ],
   [
    "Rhône",
-   4
+   5
+  ],
+  [
+   "Loire-Atlantique",
+   5
+  ],
+  [
+   "Hérault",
+   5
   ],
   [
    "Val-de-Marne",
@@ -119,77 +119,81 @@
    3
   ],
   [
-   "Gironde",
+   "Nord",
    3
   ],
   [
-   "Alpes-Maritimes",
+   "Gironde",
    3
   ]
  ],
- "auvergne": 4,
+ "auvergne": 5,
  "puy_de_dome": 0,
- "teletravail": 1,
+ "teletravail": 0,
  "contrats": [
   [
    "Alternance",
-   30
-  ],
-  [
-   "CDI",
-   26
+   31
   ],
   [
    "Stage",
-   23
+   16
   ],
   [
    "CDD / mission",
-   15
+   12
+  ],
+  [
+   "CDI",
+   11
   ],
   [
    "Non précisé",
-   9
+   3
+  ],
+  [
+   "Freelance",
+   1
   ]
  ],
  "salaires": {
-  "CDD / mission": {
-   "nb": 11,
-   "min": 26500,
-   "mediane": 33000,
-   "max": 57000
-  },
-  "Non précisé": {
-   "nb": 9,
-   "min": 31000,
-   "mediane": 43000,
-   "max": 53000
-  },
   "Stage": {
-   "nb": 6,
-   "min": 28000,
+   "nb": 5,
+   "min": 29500,
    "mediane": 32000,
    "max": 36000
   },
-  "Alternance": {
+  "Non précisé": {
    "nb": 3,
+   "min": 27000,
+   "mediane": 31000,
+   "max": 31000
+  },
+  "CDD / mission": {
+   "nb": 7,
+   "min": 26500,
+   "mediane": 33000,
+   "max": 38500
+  },
+  "Alternance": {
+   "nb": 2,
    "min": 10000,
    "mediane": 15000,
-   "max": 50000
+   "max": 15000
   },
   "CDI": {
-   "nb": 22,
+   "nb": 7,
    "min": 28200,
-   "mediane": 37000,
+   "mediane": 33000,
    "max": 110000
   }
  },
- "nb_salaires_affiches": 51,
+ "nb_salaires_affiches": 24,
  "competences": {
   "Réseaux": [
    [
     "Instagram",
-    9
+    8
    ],
    [
     "TikTok",
@@ -197,18 +201,18 @@
    ],
    [
     "Facebook",
-    6
+    5
    ],
    [
     "LinkedIn",
-    4
-   ],
-   [
-    "YouTube",
     3
    ],
    [
-    "X / Twitter",
+    "YouTube",
+    1
+   ],
+   [
+    "Pinterest",
     1
    ]
   ],
@@ -233,31 +237,31 @@
   "Compétences": [
    [
     "Création de contenu",
-    22
-   ],
-   [
-    "Stratégie social media",
     18
    ],
    [
+    "Stratégie social media",
+    13
+   ],
+   [
     "Modération / animation",
-    14
+    11
    ],
    [
     "Vidéo / Reels",
-    9
-   ],
-   [
-    "Événementiel",
-    6
+    10
    ],
    [
     "Photo",
     4
    ],
    [
-    "Publicité (Ads)",
+    "Événementiel",
     4
+   ],
+   [
+    "Publicité (Ads)",
+    3
    ],
    [
     "Influence",
@@ -268,19 +272,11 @@
     3
    ],
    [
-    "Rédaction",
+    "Anglais",
     2
    ],
    [
     "Reporting / KPI",
-    2
-   ],
-   [
-    "Newsletter / emailing",
-    2
-   ],
-   [
-    "Anglais",
     1
    ]
   ]
@@ -288,18 +284,18 @@
  "entreprises": [
   [
    "ISCOD",
-   22
+   25
   ],
   [
-   "ECG",
-   8
+   "Stage",
+   4
   ],
   [
    "CONSEIL REGIONAL PAYS DE LA LOIRE",
    4
   ],
   [
-   "Stage",
+   "Fonction publique Territoriale",
    3
   ],
   [
@@ -307,19 +303,27 @@
    3
   ],
   [
-   "iSCOD",
-   3
-  ],
-  [
-   "Fonction publique Territoriale",
-   2
-  ],
-  [
-   "577 Procter&Gamble France SAS",
-   2
-  ],
-  [
    "Maison Berger",
+   2
+  ],
+  [
+   "iSCOD",
+   2
+  ],
+  [
+   "THALES",
+   2
+  ],
+  [
+   "Butler Collection",
+   1
+  ],
+  [
+   "CRIT",
+   1
+  ],
+  [
+   "THE GENIUS COMMUNITY",
    1
   ],
   [
@@ -336,14 +340,6 @@
   ],
   [
    "Crit",
-   1
-  ],
-  [
-   "Breakout Company",
-   1
-  ],
-  [
-   "Arkema SA",
    1
   ]
  ]
