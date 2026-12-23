@@ -1,34 +1,34 @@
 {
- "date": "2026-12-22",
- "heure_utc": "05:40",
+ "date": "2026-12-23",
+ "heure_utc": "01:03",
  "canal": "Adzuna (API officielle, agrégateur d'offres)",
  "requete": "title_only=\"community manager\" (mots dans le titre), pays = France, tri par date, 6 pages de 50 au plus ; puis titre vérifié (« community manag… » ou « CM »)",
- "total_annonce": 1562,
- "nb_analysees": 47,
+ "total_annonce": 1402,
+ "nb_analysees": 54,
  "variantes": [
   [
    "community manager",
-   1562
+   1402
   ],
   [
    "chargé de communication",
-   1204
+   1187
   ],
   [
    "chargé de communication digitale",
-   161
+   159
   ],
   [
    "social media manager",
-   95
+   97
   ],
   [
    "content manager",
-   73
+   71
   ],
   [
    "influence manager",
-   22
+   24
   ],
   [
    "responsable communication digitale",
@@ -36,24 +36,28 @@
   ],
   [
    "brand content manager",
-   7
+   6
   ]
  ],
  "regions": [
   [
    "Ile-de-France",
-   14
+   16
   ],
   [
    "Non précisé",
    8
   ],
   [
+   "Nouvelle-Aquitaine",
+   5
+  ],
+  [
    "Hauts-De-France",
    5
   ],
   [
-   "Nouvelle-Aquitaine",
+   "DOM-TOM",
    4
   ],
   [
@@ -65,20 +69,16 @@
    3
   ],
   [
+   "Auvergne-Rhône-Alpes",
+   3
+  ],
+  [
    "Normandie",
    3
   ],
   [
-   "Auvergne-Rhône-Alpes",
-   2
-  ],
-  [
    "Centre",
    2
-  ],
-  [
-   "DOM-TOM",
-   1
   ],
   [
    "Bretagne",
@@ -92,64 +92,64 @@
   ],
   [
    "Paris",
+   5
+  ],
+  [
+   "La Réunion",
    4
   ],
   [
    "Gironde",
-   3
+   4
   ],
   [
    "Nord",
    3
   ],
   [
+   "Yvelines",
+   2
+  ],
+  [
    "Loire-Atlantique",
    2
   ],
   [
-   "Seine-Saint-Denis",
+   "Tarn-et-Garonne",
+   2
+  ],
+  [
+   "Rhône",
    2
   ],
   [
    "Eure",
    2
-  ],
-  [
-   "Hérault",
-   2
-  ],
-  [
-   "Drôme",
-   1
-  ],
-  [
-   "La Réunion",
-   1
   ]
  ],
- "auvergne": 2,
+ "auvergne": 3,
  "puy_de_dome": 0,
  "teletravail": 0,
  "contrats": [
   [
    "Alternance",
-   17
+   20
   ],
   [
    "Stage",
-   14
-  ],
-  [
-   "CDD / mission",
-   7
+   17
   ],
   [
    "Non précisé",
-   4
+   7
+  ],
+  [
+   "CDD / mission",
+   6
   ],
   [
    "CDI",
-   4
+   3
   ],
   [
    "Freelance",
@@ -164,14 +164,14 @@
    "max": 31000
   },
   "CDD / mission": {
-   "nb": 2,
-   "min": 27000,
+   "nb": 1,
+   "min": 38500,
    "mediane": 38500,
    "max": 38500
   },
   "Alternance": {
-   "nb": 8,
-   "min": 15000,
+   "nb": 9,
+   "min": 10000,
    "mediane": 27834,
    "max": 28800
   }
@@ -208,16 +208,20 @@
    [
     "Excel",
     2
+   ],
+   [
+    "ChatGPT / IA générative",
+    1
    ]
   ],
   "Compétences": [
    [
     "Création de contenu",
-    15
+    14
    ],
    [
     "Modération / animation",
-    13
+    14
    ],
    [
     "Vidéo / Reels",
@@ -225,7 +229,7 @@
    ],
    [
     "Stratégie social media",
-    7
+    6
    ],
    [
     "Influence",
@@ -233,6 +237,10 @@
    ],
    [
     "Photo",
+    2
+   ],
+   [
+    "Événementiel",
     2
    ],
    [
@@ -250,25 +258,25 @@
    [
     "Reporting / KPI",
     1
-   ],
-   [
-    "Événementiel",
-    1
    ]
   ]
  },
  "entreprises": [
   [
+   "ISCOD",
+   8
+  ],
+  [
    "ECG",
    8
   ],
   [
-   "ISCOD",
-   7
+   "Stage",
+   5
   ],
   [
-   "Stage",
-   3
+   "Tetranergy Business School Réunion",
+   4
   ],
   [
    "Region des Pays de la Loire",
@@ -279,12 +287,12 @@
    2
   ],
   [
-   "E.Leclerc",
+   "Maison Berger",
    2
   ],
   [
-   "Maison Berger",
-   2
+   "Thales",
+   1
   ],
   [
    "Groupe EMOSIA",
@@ -299,7 +307,7 @@
    1
   ],
   [
-   "Tetranergy Business School Réunion",
+   "E.Leclerc",
    1
   ],
   [
@@ -312,10 +320,6 @@
   ],
   [
    "iTekway",
-   1
-  ],
-  [
-   "CBS - Challenge Business School Orléans",
    1
   ]
  ]
