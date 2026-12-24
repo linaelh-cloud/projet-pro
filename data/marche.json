@@ -1,38 +1,38 @@
 {
- "date": "2026-12-23",
- "heure_utc": "01:03",
+ "date": "2026-12-24",
+ "heure_utc": "01:10",
  "canal": "Adzuna (API officielle, agrégateur d'offres)",
  "requete": "title_only=\"community manager\" (mots dans le titre), pays = France, tri par date, 6 pages de 50 au plus ; puis titre vérifié (« community manag… » ou « CM »)",
- "total_annonce": 1402,
- "nb_analysees": 54,
+ "total_annonce": 1291,
+ "nb_analysees": 49,
  "variantes": [
   [
    "community manager",
-   1402
+   1291
   ],
   [
    "chargé de communication",
-   1187
+   1166
   ],
   [
    "chargé de communication digitale",
-   159
+   154
   ],
   [
    "social media manager",
-   97
+   102
   ],
   [
    "content manager",
-   71
+   65
   ],
   [
    "influence manager",
-   24
+   25
   ],
   [
    "responsable communication digitale",
-   10
+   8
   ],
   [
    "brand content manager",
@@ -42,7 +42,7 @@
  "regions": [
   [
    "Ile-de-France",
-   16
+   14
   ],
   [
    "Non précisé",
@@ -54,14 +54,10 @@
   ],
   [
    "Hauts-De-France",
-   5
-  ],
-  [
-   "DOM-TOM",
    4
   ],
   [
-   "Occitanie",
+   "DOM-TOM",
    4
   ],
   [
@@ -81,41 +77,45 @@
    2
   ],
   [
+   "Provence-Alpes-Côte d'Azur",
+   1
+  ],
+  [
    "Bretagne",
+   1
+  ],
+  [
+   "Occitanie",
    1
   ]
  ],
  "departements": [
   [
    "Hauts-de-Seine",
-   7
-  ],
-  [
-   "Paris",
-   5
-  ],
-  [
-   "La Réunion",
-   4
+   8
   ],
   [
    "Gironde",
    4
   ],
   [
+   "La Réunion",
+   4
+  ],
+  [
+   "Paris",
+   3
+  ],
+  [
    "Nord",
    3
   ],
   [
-   "Yvelines",
+   "Seine-Saint-Denis",
    2
   ],
   [
    "Loire-Atlantique",
-   2
-  ],
-  [
-   "Tarn-et-Garonne",
    2
   ],
   [
@@ -125,6 +125,10 @@
   [
    "Eure",
    2
+  ],
+  [
+   "Alpes-Maritimes",
+   1
   ]
  ],
  "auvergne": 3,
@@ -132,48 +136,44 @@
  "teletravail": 0,
  "contrats": [
   [
-   "Alternance",
-   20
-  ],
-  [
    "Stage",
    17
   ],
   [
+   "Alternance",
+   14
+  ],
+  [
    "Non précisé",
-   7
+   9
   ],
   [
    "CDD / mission",
-   6
+   5
   ],
   [
    "CDI",
-   3
-  ],
-  [
-   "Freelance",
-   1
+   4
   ]
  ],
  "salaires": {
+  "Alternance": {
+   "nb": 8,
+   "min": 15000,
+   "mediane": 27834,
+   "max": 28800
+  },
+  "CDD / mission": {
+   "nb": 2,
+   "min": 8196,
+   "mediane": 38500,
+   "max": 38500
+  },
   "Non précisé": {
    "nb": 3,
    "min": 31000,
    "mediane": 31000,
    "max": 31000
-  },
-  "CDD / mission": {
-   "nb": 1,
-   "min": 38500,
-   "mediane": 38500,
-   "max": 38500
-  },
-  "Alternance": {
-   "nb": 9,
-   "min": 10000,
-   "mediane": 27834,
-   "max": 28800
   }
  },
  "nb_salaires_affiches": 13,
@@ -181,51 +181,47 @@
   "Réseaux": [
    [
     "Instagram",
-    6
+    7
    ],
    [
     "TikTok",
-    5
+    6
    ],
    [
     "Facebook",
-    5
+    6
    ],
    [
     "LinkedIn",
-    4
+    5
+   ],
+   [
+    "YouTube",
+    2
    ],
    [
     "Pinterest",
     2
-   ],
-   [
-    "YouTube",
-    1
    ]
   ],
   "Outils": [
    [
     "Excel",
     2
-   ],
-   [
-    "ChatGPT / IA générative",
-    1
    ]
   ],
   "Compétences": [
    [
     "Création de contenu",
-    14
+    16
    ],
    [
     "Modération / animation",
-    14
+    12
    ],
    [
     "Vidéo / Reels",
-    8
+    6
    ],
    [
     "Stratégie social media",
@@ -240,16 +236,8 @@
     2
    ],
    [
-    "Événementiel",
-    2
-   ],
-   [
     "Anglais",
     2
-   ],
-   [
-    "Publicité (Ads)",
-    1
    ],
    [
     "Veille",
@@ -258,20 +246,20 @@
    [
     "Reporting / KPI",
     1
+   ],
+   [
+    "Événementiel",
+    1
    ]
   ]
  },
  "entreprises": [
   [
-   "ISCOD",
-   8
-  ],
-  [
    "ECG",
    8
   ],
   [
-   "Stage",
+   "ISCOD",
    5
   ],
   [
@@ -279,16 +267,36 @@
    4
   ],
   [
-   "Region des Pays de la Loire",
+   "Stage",
+   3
+  ],
+  [
+   "E.Leclerc",
    2
   ],
   [
-   "Fonction publique Territoriale",
+   "Region des Pays de la Loire",
    2
   ],
   [
    "Maison Berger",
    2
+  ],
+  [
+   "FDJ UNITED",
+   1
+  ],
+  [
+   "mateam",
+   1
+  ],
+  [
+   "Salve.Inno Consulting",
+   1
+  ],
+  [
+   "Groupe Vitamine T",
+   1
   ],
   [
    "Thales",
@@ -303,23 +311,7 @@
    1
   ],
   [
-   "M CHAPOUTIER",
-   1
-  ],
-  [
-   "E.Leclerc",
-   1
-  ],
-  [
-   "Repro-IT",
-   1
-  ],
-  [
-   "Ministere Interieur",
-   1
-  ],
-  [
-   "iTekway",
+   "Fonction publique Territoriale",
    1
   ]
  ]
