@@ -1,30 +1,30 @@
 {
- "date": "2026-12-26",
- "heure_utc": "00:55",
+ "date": "2026-12-27",
+ "heure_utc": "04:29",
  "canal": "Adzuna (API officielle, agrégateur d'offres)",
  "requete": "title_only=\"community manager\" (mots dans le titre), pays = France, tri par date, 6 pages de 50 au plus ; puis titre vérifié (« community manag… » ou « CM »)",
- "total_annonce": 1562,
- "nb_analysees": 42,
+ "total_annonce": 1413,
+ "nb_analysees": 41,
  "variantes": [
   [
    "community manager",
-   1562
+   1413
   ],
   [
    "chargé de communication",
-   1297
+   1171
   ],
   [
    "chargé de communication digitale",
-   160
+   149
   ],
   [
    "social media manager",
-   105
+   95
   ],
   [
    "content manager",
-   70
+   78
   ],
   [
    "influence manager",
@@ -36,20 +36,20 @@
   ],
   [
    "brand content manager",
-   6
+   5
   ]
  ],
  "regions": [
   [
    "Ile-de-France",
-   11
+   12
   ],
   [
    "Hauts-De-France",
-   7
+   8
   ],
   [
-   "Nouvelle-Aquitaine",
+   "DOM-TOM",
    6
   ],
   [
@@ -57,27 +57,19 @@
    4
   ],
   [
-   "DOM-TOM",
+   "Provence-Alpes-Côte d'Azur",
    4
   ],
   [
-   "Provence-Alpes-Côte d'Azur",
+   "Nouvelle-Aquitaine",
    3
-  ],
-  [
-   "Auvergne-Rhône-Alpes",
-   2
   ],
   [
    "Pays de la Loire",
    2
   ],
   [
-   "Pays-de-la-Loire",
-   1
-  ],
-  [
-   "Bretagne",
+   "Auvergne-Rhône-Alpes",
    1
   ],
   [
@@ -88,30 +80,30 @@
  "departements": [
   [
    "Nord",
-   7
-  ],
-  [
-   "Gironde",
-   5
+   8
   ],
   [
    "La Réunion",
+   5
+  ],
+  [
+   "Hauts-de-Seine",
    4
+  ],
+  [
+   "Alpes-Maritimes",
+   3
   ],
   [
    "Paris",
    3
   ],
   [
-   "Hauts-de-Seine",
+   "Gironde",
    3
   ],
   [
    "Val-de-Marne",
-   3
-  ],
-  [
-   "Alpes-Maritimes",
    2
   ],
   [
@@ -119,40 +111,46 @@
    2
   ],
   [
-   "Hautes-Alpes",
+   "Martinique",
    1
   ],
   [
-   "Essonne",
+   "Hautes-Alpes",
    1
   ]
  ],
- "auvergne": 2,
+ "auvergne": 1,
  "puy_de_dome": 0,
  "teletravail": 0,
  "contrats": [
   [
+   "Alternance",
+   9
+  ],
+  [
    "Stage",
-   17
+   9
   ],
   [
    "CDI",
-   8
+   9
+  ],
+  [
+   "Non précisé",
+   7
   ],
   [
    "CDD / mission",
    7
-  ],
-  [
-   "Non précisé",
-   6
-  ],
-  [
-   "Alternance",
-   4
   ]
  ],
  "salaires": {
+  "Alternance": {
+   "nb": 3,
+   "min": 14454,
+   "mediane": 24000,
+   "max": 25530
+  },
   "Non précisé": {
    "nb": 1,
    "min": 60000,
@@ -164,23 +162,15 @@
    "min": 8196,
    "mediane": 8196,
    "max": 8196
-  },
-  "Stage": {
-   "nb": 1,
-   "min": 10098,
-   "mediane": 10098,
-   "max": 10098
-  },
-  "Alternance": {
-   "nb": 2,
-   "min": 25530,
-   "mediane": 25530,
-   "max": 25530
   }
  },
  "nb_salaires_affiches": 5,
  "competences": {
   "Réseaux": [
+   [
+    "TikTok",
+    4
+   ],
    [
     "Instagram",
     3
@@ -188,10 +178,6 @@
    [
     "Facebook",
     3
-   ],
-   [
-    "TikTok",
-    2
    ],
    [
     "LinkedIn",
@@ -211,11 +197,11 @@
   "Compétences": [
    [
     "Création de contenu",
-    17
+    19
    ],
    [
     "Modération / animation",
-    7
+    8
    ],
    [
     "Stratégie social media",
@@ -223,30 +209,34 @@
    ],
    [
     "Vidéo / Reels",
-    5
-   ],
-   [
-    "Photo",
     3
    ],
    [
-    "Événementiel",
+    "Veille",
+    3
+   ],
+   [
+    "Photo",
     2
    ],
    [
     "Reporting / KPI",
+    2
+   ],
+   [
+    "Événementiel",
     1
    ]
   ]
  },
  "entreprises": [
   [
-   "European Camping Group",
-   6
-  ],
-  [
    "Groupe Vitamine T",
    5
+  ],
+  [
+   "ISCOD",
+   4
   ],
   [
    "Tetranergy Business School Réunion",
@@ -257,7 +247,11 @@
    3
   ],
   [
-   "Repro-IT",
+   "E.Leclerc",
+   3
+  ],
+  [
+   "Fonction publique Territoriale",
    2
   ],
   [
@@ -265,15 +259,27 @@
    2
   ],
   [
+   "Groupe Actual",
+   1
+  ],
+  [
+   "Groupement Mousquetaires",
+   1
+  ],
+  [
+   "SKILLIE",
+   1
+  ],
+  [
    "Winamax",
    1
   ],
   [
-   "Choisir le Service Public",
+   "Cœur d'Essonne Agglomération",
    1
   ],
   [
-   "Cœur d'Essonne Agglomération",
+   "Stéphane Plaza Immobilier",
    1
   ],
   [
@@ -282,22 +288,6 @@
   ],
   [
    "Agence LU6.1",
-   1
-  ],
-  [
-   "Arkema",
-   1
-  ],
-  [
-   "Clicochic le Petit Bec",
-   1
-  ],
-  [
-   "Fnac Darty",
-   1
-  ],
-  [
-   "Audi",
    1
   ]
  ]
