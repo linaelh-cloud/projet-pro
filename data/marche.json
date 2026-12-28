@@ -1,30 +1,30 @@
 {
- "date": "2026-12-27",
- "heure_utc": "04:29",
+ "date": "2026-12-28",
+ "heure_utc": "00:36",
  "canal": "Adzuna (API officielle, agrégateur d'offres)",
  "requete": "title_only=\"community manager\" (mots dans le titre), pays = France, tri par date, 6 pages de 50 au plus ; puis titre vérifié (« community manag… » ou « CM »)",
- "total_annonce": 1413,
- "nb_analysees": 41,
+ "total_annonce": 1595,
+ "nb_analysees": 39,
  "variantes": [
   [
    "community manager",
-   1413
+   1595
   ],
   [
    "chargé de communication",
-   1171
+   1222
   ],
   [
    "chargé de communication digitale",
-   149
+   154
   ],
   [
    "social media manager",
-   95
+   96
   ],
   [
    "content manager",
-   78
+   79
   ],
   [
    "influence manager",
@@ -46,19 +46,19 @@
   ],
   [
    "Hauts-De-France",
-   8
+   7
   ],
   [
    "DOM-TOM",
    6
   ],
   [
-   "Non précisé",
+   "Provence-Alpes-Côte d'Azur",
    4
   ],
   [
-   "Provence-Alpes-Côte d'Azur",
-   4
+   "Non précisé",
+   3
   ],
   [
    "Nouvelle-Aquitaine",
@@ -80,15 +80,11 @@
  "departements": [
   [
    "Nord",
-   8
+   7
   ],
   [
    "La Réunion",
    5
-  ],
-  [
-   "Hauts-de-Seine",
-   4
   ],
   [
    "Alpes-Maritimes",
@@ -103,7 +99,15 @@
    3
   ],
   [
+   "Hauts-de-Seine",
+   3
+  ],
+  [
    "Val-de-Marne",
+   2
+  ],
+  [
+   "Seine-Saint-Denis",
    2
   ],
   [
@@ -112,10 +116,6 @@
   ],
   [
    "Martinique",
-   1
-  ],
-  [
-   "Hautes-Alpes",
    1
   ]
  ],
@@ -137,11 +137,11 @@
   ],
   [
    "Non précisé",
-   7
+   6
   ],
   [
    "CDD / mission",
-   7
+   6
   ]
  ],
  "salaires": {
@@ -168,11 +168,11 @@
  "competences": {
   "Réseaux": [
    [
-    "TikTok",
-    4
+    "Instagram",
+    3
    ],
    [
-    "Instagram",
+    "TikTok",
     3
    ],
    [
@@ -201,18 +201,14 @@
    ],
    [
     "Modération / animation",
-    8
+    7
    ],
    [
     "Stratégie social media",
-    6
+    5
    ],
    [
     "Vidéo / Reels",
-    3
-   ],
-   [
-    "Veille",
     3
    ],
    [
@@ -220,8 +216,12 @@
     2
    ],
    [
-    "Reporting / KPI",
+    "Veille",
     2
+   ],
+   [
+    "Reporting / KPI",
+    1
    ],
    [
     "Événementiel",
@@ -263,7 +263,7 @@
    1
   ],
   [
-   "Groupement Mousquetaires",
+   "GROUPEMENT MOUSQUETAIRES",
    1
   ],
   [
