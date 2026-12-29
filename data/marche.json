@@ -1,26 +1,26 @@
 {
- "date": "2026-12-28",
- "heure_utc": "00:36",
+ "date": "2026-12-29",
+ "heure_utc": "16:57",
  "canal": "Adzuna (API officielle, agrégateur d'offres)",
  "requete": "title_only=\"community manager\" (mots dans le titre), pays = France, tri par date, 6 pages de 50 au plus ; puis titre vérifié (« community manag… » ou « CM »)",
- "total_annonce": 1595,
- "nb_analysees": 39,
+ "total_annonce": 1671,
+ "nb_analysees": 34,
  "variantes": [
   [
    "community manager",
-   1595
+   1671
   ],
   [
    "chargé de communication",
-   1222
+   1237
   ],
   [
    "chargé de communication digitale",
-   154
+   158
   ],
   [
    "social media manager",
-   96
+   97
   ],
   [
    "content manager",
@@ -36,17 +36,13 @@
   ],
   [
    "brand content manager",
-   5
+   4
   ]
  ],
  "regions": [
   [
    "Ile-de-France",
-   12
-  ],
-  [
-   "Hauts-De-France",
-   7
+   10
   ],
   [
    "DOM-TOM",
@@ -54,37 +50,41 @@
   ],
   [
    "Provence-Alpes-Côte d'Azur",
+   5
+  ],
+  [
+   "Hauts-De-France",
+   5
+  ],
+  [
+   "Nouvelle-Aquitaine",
    4
   ],
   [
    "Non précisé",
-   3
-  ],
-  [
-   "Nouvelle-Aquitaine",
-   3
+   2
   ],
   [
    "Pays de la Loire",
    2
-  ],
-  [
-   "Auvergne-Rhône-Alpes",
-   1
-  ],
-  [
-   "Occitanie",
-   1
   ]
  ],
  "departements": [
   [
-   "Nord",
-   7
+   "La Réunion",
+   6
   ],
   [
-   "La Réunion",
+   "Nord",
    5
+  ],
+  [
+   "Gironde",
+   4
+  ],
+  [
+   "Val-de-Marne",
+   3
   ],
   [
    "Alpes-Maritimes",
@@ -95,19 +95,7 @@
    3
   ],
   [
-   "Gironde",
-   3
-  ],
-  [
    "Hauts-de-Seine",
-   3
-  ],
-  [
-   "Val-de-Marne",
-   2
-  ],
-  [
-   "Seine-Saint-Denis",
    2
   ],
   [
@@ -115,42 +103,40 @@
    2
   ],
   [
-   "Martinique",
+   "Bouches-du-Rhône",
+   1
+  ],
+  [
+   "Hautes-Alpes",
    1
   ]
  ],
- "auvergne": 1,
+ "auvergne": 0,
  "puy_de_dome": 0,
  "teletravail": 0,
  "contrats": [
   [
-   "Alternance",
-   9
+   "Stage",
+   11
   ],
   [
-   "Stage",
+   "Non précisé",
    9
   ],
   [
    "CDI",
-   9
-  ],
-  [
-   "Non précisé",
    6
   ],
   [
    "CDD / mission",
-   6
+   5
+  ],
+  [
+   "Alternance",
+   3
   ]
  ],
  "salaires": {
-  "Alternance": {
-   "nb": 3,
-   "min": 14454,
-   "mediane": 24000,
-   "max": 25530
-  },
   "Non précisé": {
    "nb": 1,
    "min": 60000,
@@ -164,24 +150,24 @@
    "max": 8196
   }
  },
- "nb_salaires_affiches": 5,
+ "nb_salaires_affiches": 2,
  "competences": {
   "Réseaux": [
    [
     "Instagram",
-    3
-   ],
-   [
-    "TikTok",
-    3
+    2
    ],
    [
     "Facebook",
-    3
+    2
+   ],
+   [
+    "TikTok",
+    1
    ],
    [
     "LinkedIn",
-    2
+    1
    ],
    [
     "YouTube",
@@ -197,18 +183,18 @@
   "Compétences": [
    [
     "Création de contenu",
-    19
-   ],
-   [
-    "Modération / animation",
-    7
+    17
    ],
    [
     "Stratégie social media",
-    5
+    4
    ],
    [
     "Vidéo / Reels",
+    3
+   ],
+   [
+    "Modération / animation",
     3
    ],
    [
@@ -216,38 +202,26 @@
     2
    ],
    [
-    "Veille",
-    2
-   ],
-   [
-    "Reporting / KPI",
-    1
-   ],
-   [
     "Événementiel",
-    1
+    2
    ]
   ]
  },
  "entreprises": [
+  [
+   "Tetranergy Business School Réunion",
+   6
+  ],
+  [
+   "Stage",
+   6
+  ],
   [
    "Groupe Vitamine T",
    5
   ],
   [
    "ISCOD",
-   4
-  ],
-  [
-   "Tetranergy Business School Réunion",
-   4
-  ],
-  [
-   "Stage",
-   3
-  ],
-  [
-   "E.Leclerc",
    3
   ],
   [
@@ -257,18 +231,6 @@
   [
    "Region des Pays de la Loire",
    2
-  ],
-  [
-   "Groupe Actual",
-   1
-  ],
-  [
-   "GROUPEMENT MOUSQUETAIRES",
-   1
-  ],
-  [
-   "SKILLIE",
-   1
   ],
   [
    "Winamax",
@@ -288,6 +250,22 @@
   ],
   [
    "Agence LU6.1",
+   1
+  ],
+  [
+   "Fnac Darty - Siège",
+   1
+  ],
+  [
+   "FDJ UNITED",
+   1
+  ],
+  [
+   "mateam",
+   1
+  ],
+  [
+   "Salve.Inno Consulting",
    1
   ]
  ]
