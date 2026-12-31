@@ -1,18 +1,18 @@
 {
- "date": "2026-12-30",
- "heure_utc": "05:03",
+ "date": "2026-12-31",
+ "heure_utc": "05:07",
  "canal": "Adzuna (API officielle, agrégateur d'offres)",
  "requete": "title_only=\"community manager\" (mots dans le titre), pays = France, tri par date, 6 pages de 50 au plus ; puis titre vérifié (« community manag… » ou « CM »)",
- "total_annonce": 1637,
- "nb_analysees": 39,
+ "total_annonce": 1319,
+ "nb_analysees": 46,
  "variantes": [
   [
    "community manager",
-   1637
+   1319
   ],
   [
    "chargé de communication",
-   1203
+   1194
   ],
   [
    "chargé de communication digitale",
@@ -20,11 +20,11 @@
   ],
   [
    "social media manager",
-   101
+   97
   ],
   [
    "content manager",
-   82
+   79
   ],
   [
    "influence manager",
@@ -32,29 +32,33 @@
   ],
   [
    "responsable communication digitale",
-   8
+   9
   ],
   [
    "brand content manager",
-   4
+   5
   ]
  ],
  "regions": [
   [
    "Ile-de-France",
-   12
-  ],
-  [
-   "Hauts-De-France",
-   6
+   15
   ],
   [
    "DOM-TOM",
-   6
+   7
   ],
   [
    "Provence-Alpes-Côte d'Azur",
    5
+  ],
+  [
+   "Occitanie",
+   4
+  ],
+  [
+   "Hauts-De-France",
+   4
   ],
   [
    "Non précisé",
@@ -62,32 +66,44 @@
   ],
   [
    "Nouvelle-Aquitaine",
-   4
+   3
   ],
   [
    "Pays de la Loire",
    2
+  ],
+  [
+   "Centre",
+   1
+  ],
+  [
+   "Auvergne-Rhône-Alpes",
+   1
   ]
  ],
  "departements": [
   [
-   "Nord",
-   6
+   "La Réunion",
+   7
   ],
   [
-   "La Réunion",
-   6
+   "Nord",
+   4
+  ],
+  [
+   "Paris",
+   4
   ],
   [
    "Val-de-Marne",
    4
   ],
   [
-   "Gironde",
+   "Hauts-de-Seine",
    4
   ],
   [
-   "Hauts-de-Seine",
+   "Gers",
    3
   ],
   [
@@ -95,7 +111,7 @@
    3
   ],
   [
-   "Paris",
+   "Gironde",
    3
   ],
   [
@@ -103,37 +119,33 @@
    2
   ],
   [
-   "Bouches-du-Rhône",
-   1
-  ],
-  [
-   "Hautes-Alpes",
+   "Loiret",
    1
   ]
  ],
- "auvergne": 0,
+ "auvergne": 1,
  "puy_de_dome": 0,
  "teletravail": 0,
  "contrats": [
   [
    "Stage",
-   12
+   13
   ],
   [
    "Non précisé",
+   12
+  ],
+  [
+   "CDD / mission",
    10
   ],
   [
    "Alternance",
-   6
+   7
   ],
   [
    "CDI",
-   6
-  ],
-  [
-   "CDD / mission",
-   5
+   4
   ]
  ],
  "salaires": {
@@ -143,37 +155,43 @@
    "mediane": 60000,
    "max": 60000
   },
-  "Alternance": {
-   "nb": 1,
-   "min": 14454,
-   "mediane": 14454,
-   "max": 14454
-  },
   "CDD / mission": {
    "nb": 1,
    "min": 8196,
    "mediane": 8196,
    "max": 8196
+  },
+  "Stage": {
+   "nb": 1,
+   "min": 73248,
+   "mediane": 73248,
+   "max": 73248
+  },
+  "Alternance": {
+   "nb": 1,
+   "min": 25530,
+   "mediane": 25530,
+   "max": 25530
   }
  },
- "nb_salaires_affiches": 4,
+ "nb_salaires_affiches": 5,
  "competences": {
   "Réseaux": [
    [
     "Instagram",
+    6
+   ],
+   [
+    "TikTok",
     4
    ],
    [
     "LinkedIn",
-    3
+    4
    ],
    [
     "Facebook",
-    3
-   ],
-   [
-    "TikTok",
-    2
+    4
    ],
    [
     "YouTube",
@@ -193,22 +211,22 @@
   "Compétences": [
    [
     "Création de contenu",
-    17
-   ],
-   [
-    "Stratégie social media",
-    5
+    16
    ],
    [
     "Modération / animation",
-    5
+    9
+   ],
+   [
+    "Stratégie social media",
+    7
    ],
    [
     "Vidéo / Reels",
     4
    ],
    [
-    "Événementiel",
+    "Veille",
     3
    ],
    [
@@ -216,30 +234,38 @@
     2
    ],
    [
+    "Événementiel",
+    2
+   ],
+   [
     "Influence",
+    1
+   ],
+   [
+    "Reporting / KPI",
     1
    ]
   ]
  },
  "entreprises": [
   [
-   "Stage",
+   "Tetranergy Business School Réunion",
    7
   ],
   [
-   "Tetranergy Business School Réunion",
+   "Stage",
    6
   ],
   [
-   "Groupe Vitamine T",
-   4
-  ],
-  [
    "ISCOD",
-   3
+   5
   ],
   [
    "Fonction publique Territoriale",
+   4
+  ],
+  [
+   "E.Leclerc",
    2
   ],
   [
@@ -247,19 +273,23 @@
    2
   ],
   [
-   "Mairie de Lille",
+   "Mairie Auch",
    1
   ],
   [
-   "Galileo Global Education",
+   "Choisir le Service Public",
+   1
+  ],
+  [
+   "Fédération Française d'Equitation",
+   1
+  ],
+  [
+   "Eva Travel",
    1
   ],
   [
    "CLUSTER EAU-MILIEUX-SOLS PARIS ILE-DE-FRANCE",
-   1
-  ],
-  [
-   "Prismamedia",
    1
   ],
   [
@@ -276,10 +306,6 @@
   ],
   [
    "Station F",
-   1
-  ],
-  [
-   "Agence LU6.1",
    1
   ]
  ]
