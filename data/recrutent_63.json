@@ -1,9 +1,9 @@
 {
- "date": "2027-01-01",
+ "date": "2027-01-02",
  "canal": "Adzuna (API officielle)",
  "requete": "where=\"Puy-de-Dôme\", tous métiers, tri par date, 20 pages de 50 au plus",
- "total_annonce": 9436,
+ "total_annonce": 8997,
  "nb_analysees": 1000,
- "nb_employeurs": 196,
+ "nb_employeurs": 209,
  "recrutent": {}
 }
